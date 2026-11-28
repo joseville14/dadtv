@@ -1,7 +1,7 @@
 {
   "date": "2026-11-28",
   "tz": "America/Santiago",
-  "builtAt": "2026-11-28T16:06:20-03:00",
+  "builtAt": "2026-11-28T18:07:21-03:00",
   "leagues": {
     "chi.1": "ok 2",
     "arg.1": "ok 2",
@@ -177,7 +177,7 @@
       "kickoff": "2026-11-28T14:30:00-03:00",
       "kickoffMs": 1795887000000,
       "time": "14:30",
-      "status": "in",
+      "status": "post",
       "tvgId": "SkySportsPremierLeague.uk",
       "bind": "epg"
     },
@@ -190,7 +190,7 @@
       "kickoff": "2026-11-28T14:30:00-03:00",
       "kickoffMs": 1795887000000,
       "time": "14:30",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPNDeportes.us",
       "bind": "epg"
     },
@@ -203,7 +203,7 @@
       "kickoff": "2026-11-28T14:30:00-03:00",
       "kickoffMs": 1795887000000,
       "time": "14:30",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPNPremium.cl",
       "bind": "epg"
     },
@@ -216,7 +216,7 @@
       "kickoff": "2026-11-28T14:30:00-03:00",
       "kickoffMs": 1795887000000,
       "time": "14:30",
-      "status": "in"
+      "status": "post"
     },
     {
       "id": "401933724",
@@ -227,7 +227,7 @@
       "kickoff": "2026-11-28T16:30:00-03:00",
       "kickoffMs": 1795894200000,
       "time": "16:30",
-      "status": "pre"
+      "status": "in"
     },
     {
       "id": "401874977",
@@ -238,7 +238,7 @@
       "kickoff": "2026-11-28T16:45:00-03:00",
       "kickoffMs": 1795895100000,
       "time": "16:45",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPN4.br",
       "bind": "epg"
     },
@@ -251,7 +251,7 @@
       "kickoff": "2026-11-28T17:00:00-03:00",
       "kickoffMs": 1795896000000,
       "time": "17:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "FoxSports.ar",
       "bind": "epg"
     },
@@ -264,7 +264,7 @@
       "kickoff": "2026-11-28T17:00:00-03:00",
       "kickoffMs": 1795896000000,
       "time": "17:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPN2.cl",
       "bind": "epg"
     },
@@ -277,7 +277,7 @@
       "kickoff": "2026-11-28T18:00:00-03:00",
       "kickoffMs": 1795899600000,
       "time": "18:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "TNTSportsPremium.cl",
         "TNTSports.cl"
