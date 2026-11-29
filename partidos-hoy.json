@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "tz": "America/Santiago",
-  "builtAt": "2026-11-29T18:06:20-03:00",
+  "builtAt": "2026-11-29T20:06:21-03:00",
   "leagues": {
     "chi.1": "ok 6",
     "arg.1": "ok 2",
@@ -270,7 +270,7 @@
       "kickoff": "2026-11-29T16:00:00-03:00",
       "kickoffMs": 1795978800000,
       "time": "16:00",
-      "status": "in",
+      "status": "post",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -289,7 +289,7 @@
       "kickoff": "2026-11-29T16:45:00-03:00",
       "kickoffMs": 1795981500000,
       "time": "16:45",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPN2.cl",
       "bind": "epg"
     },
@@ -302,7 +302,7 @@
       "kickoff": "2026-11-29T17:00:00-03:00",
       "kickoffMs": 1795982400000,
       "time": "17:00",
-      "status": "in",
+      "status": "post",
       "tvgId": "TyCSports.ar",
       "bind": "epg"
     },
@@ -315,7 +315,7 @@
       "kickoff": "2026-11-29T17:00:00-03:00",
       "kickoffMs": 1795982400000,
       "time": "17:00",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPN2.ar",
       "bind": "epg"
     },
@@ -328,7 +328,7 @@
       "kickoff": "2026-11-29T18:00:00-03:00",
       "kickoffMs": 1795986000000,
       "time": "18:00",
-      "status": "in",
+      "status": "post",
       "maybe": [
         "TNTSportsPremium.cl",
         "TNTSports.cl"
@@ -344,7 +344,7 @@
       "kickoff": "2026-11-29T18:00:00-03:00",
       "kickoffMs": 1795986000000,
       "time": "18:00",
-      "status": "in",
+      "status": "post",
       "maybe": [
         "TNTSportsPremium.cl",
         "TNTSports.cl"
@@ -360,7 +360,7 @@
       "kickoff": "2026-11-29T18:30:00-03:00",
       "kickoffMs": 1795987800000,
       "time": "18:30",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SporTV.br",
         "SporTV2.br",
@@ -381,7 +381,7 @@
       "kickoff": "2026-11-29T18:30:00-03:00",
       "kickoffMs": 1795987800000,
       "time": "18:30",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SporTV.br",
         "SporTV2.br",
@@ -402,7 +402,7 @@
       "kickoff": "2026-11-29T18:30:00-03:00",
       "kickoffMs": 1795987800000,
       "time": "18:30",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SporTV.br",
         "SporTV2.br",
@@ -423,7 +423,7 @@
       "kickoff": "2026-11-29T19:00:00-03:00",
       "kickoffMs": 1795989600000,
       "time": "19:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -442,7 +442,7 @@
       "kickoff": "2026-11-29T19:30:00-03:00",
       "kickoffMs": 1795991400000,
       "time": "19:30",
-      "status": "pre",
+      "status": "in",
       "tvgId": "SporTV.br",
       "bind": "epg"
     },
