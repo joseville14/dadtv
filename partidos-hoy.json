@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "tz": "America/Santiago",
-  "builtAt": "2026-11-29T10:07:53-03:00",
+  "builtAt": "2026-11-29T12:06:20-03:00",
   "leagues": {
     "chi.1": "ok 6",
     "arg.1": "ok 2",
@@ -29,7 +29,7 @@
       "kickoff": "2026-11-29T08:30:00-03:00",
       "kickoffMs": 1795951800000,
       "time": "08:30",
-      "status": "in",
+      "status": "post",
       "maybe": [
         "SkySportCalcio.it",
         "DAZN1.it"
@@ -45,7 +45,7 @@
       "kickoff": "2026-11-29T09:00:00-03:00",
       "kickoffMs": 1795953600000,
       "time": "09:00",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPN2.cl",
       "bind": "epg"
     },
@@ -58,7 +58,7 @@
       "kickoff": "2026-11-29T10:00:00-03:00",
       "kickoffMs": 1795957200000,
       "time": "10:00",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPNDeportes.us",
       "bind": "epg"
     },
@@ -71,7 +71,7 @@
       "kickoff": "2026-11-29T11:00:00-03:00",
       "kickoffMs": 1795960800000,
       "time": "11:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SkySportCalcio.it",
         "DAZN1.it"
@@ -87,7 +87,7 @@
       "kickoff": "2026-11-29T11:05:00-03:00",
       "kickoffMs": 1795961100000,
       "time": "11:05",
-      "status": "pre",
+      "status": "in",
       "tvgId": "SkySportsPremierLeague.uk",
       "bind": "epg"
     },
@@ -100,7 +100,7 @@
       "kickoff": "2026-11-29T11:05:00-03:00",
       "kickoffMs": 1795961100000,
       "time": "11:05",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPN2.cl",
       "bind": "epg"
     },
@@ -113,7 +113,7 @@
       "kickoff": "2026-11-29T11:05:00-03:00",
       "kickoffMs": 1795961100000,
       "time": "11:05",
-      "status": "pre",
+      "status": "in",
       "tvgId": "SkySportsPremierLeague.uk",
       "bind": "epg"
     },
@@ -126,7 +126,7 @@
       "kickoff": "2026-11-29T11:05:00-03:00",
       "kickoffMs": 1795961100000,
       "time": "11:05",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPN.br",
       "bind": "epg"
     },
@@ -139,7 +139,7 @@
       "kickoff": "2026-11-29T11:30:00-03:00",
       "kickoffMs": 1795962600000,
       "time": "11:30",
-      "status": "pre",
+      "status": "in",
       "tvgId": "SporTV.br",
       "bind": "epg"
     },
