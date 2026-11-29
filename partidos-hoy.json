@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "tz": "America/Santiago",
-  "builtAt": "2026-11-29T14:06:19-03:00",
+  "builtAt": "2026-11-29T16:06:20-03:00",
   "leagues": {
     "chi.1": "ok 6",
     "arg.1": "ok 2",
@@ -152,7 +152,7 @@
       "kickoff": "2026-11-29T12:15:00-03:00",
       "kickoffMs": 1795965300000,
       "time": "12:15",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPNDeportes.us",
       "bind": "epg"
     },
@@ -165,7 +165,7 @@
       "kickoff": "2026-11-29T13:30:00-03:00",
       "kickoffMs": 1795969800000,
       "time": "13:30",
-      "status": "in",
+      "status": "post",
       "tvgId": "SkySportsPremierLeague.uk",
       "bind": "epg"
     },
@@ -178,7 +178,7 @@
       "kickoff": "2026-11-29T13:30:00-03:00",
       "kickoffMs": 1795969800000,
       "time": "13:30",
-      "status": "in",
+      "status": "post",
       "maybe": [
         "ESPNPremium.cl",
         "ESPN.cl",
@@ -197,7 +197,7 @@
       "kickoff": "2026-11-29T14:00:00-03:00",
       "kickoffMs": 1795971600000,
       "time": "14:00",
-      "status": "in",
+      "status": "post",
       "tvgId": "SkySportCalcio.it",
       "bind": "epg"
     },
@@ -210,7 +210,7 @@
       "kickoff": "2026-11-29T14:30:00-03:00",
       "kickoffMs": 1795973400000,
       "time": "14:30",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPNDeportes.us",
       "bind": "epg"
     },
@@ -223,7 +223,7 @@
       "kickoff": "2026-11-29T15:30:00-03:00",
       "kickoffMs": 1795977000000,
       "time": "15:30",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPNPremium.cl",
       "bind": "epg"
     },
@@ -236,7 +236,7 @@
       "kickoff": "2026-11-29T16:00:00-03:00",
       "kickoffMs": 1795978800000,
       "time": "16:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "WinSportsPlus.co",
       "bind": "epg"
     },
@@ -249,7 +249,7 @@
       "kickoff": "2026-11-29T16:00:00-03:00",
       "kickoffMs": 1795978800000,
       "time": "16:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SporTV.br",
         "SporTV2.br",
