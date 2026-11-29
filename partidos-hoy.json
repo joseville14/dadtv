@@ -1,7 +1,7 @@
 {
   "date": "2026-11-29",
   "tz": "America/Santiago",
-  "builtAt": "2026-11-29T16:06:20-03:00",
+  "builtAt": "2026-11-29T18:06:20-03:00",
   "leagues": {
     "chi.1": "ok 6",
     "arg.1": "ok 2",
@@ -210,7 +210,7 @@
       "kickoff": "2026-11-29T14:30:00-03:00",
       "kickoffMs": 1795973400000,
       "time": "14:30",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPNDeportes.us",
       "bind": "epg"
     },
@@ -223,7 +223,7 @@
       "kickoff": "2026-11-29T15:30:00-03:00",
       "kickoffMs": 1795977000000,
       "time": "15:30",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPNPremium.cl",
       "bind": "epg"
     },
@@ -236,7 +236,7 @@
       "kickoff": "2026-11-29T16:00:00-03:00",
       "kickoffMs": 1795978800000,
       "time": "16:00",
-      "status": "in",
+      "status": "post",
       "tvgId": "WinSportsPlus.co",
       "bind": "epg"
     },
@@ -249,7 +249,7 @@
       "kickoff": "2026-11-29T16:00:00-03:00",
       "kickoffMs": 1795978800000,
       "time": "16:00",
-      "status": "in",
+      "status": "post",
       "maybe": [
         "SporTV.br",
         "SporTV2.br",
@@ -270,7 +270,7 @@
       "kickoff": "2026-11-29T16:00:00-03:00",
       "kickoffMs": 1795978800000,
       "time": "16:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -289,7 +289,7 @@
       "kickoff": "2026-11-29T16:45:00-03:00",
       "kickoffMs": 1795981500000,
       "time": "16:45",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPN2.cl",
       "bind": "epg"
     },
@@ -302,7 +302,7 @@
       "kickoff": "2026-11-29T17:00:00-03:00",
       "kickoffMs": 1795982400000,
       "time": "17:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "TyCSports.ar",
       "bind": "epg"
     },
@@ -315,7 +315,7 @@
       "kickoff": "2026-11-29T17:00:00-03:00",
       "kickoffMs": 1795982400000,
       "time": "17:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPN2.ar",
       "bind": "epg"
     },
@@ -328,7 +328,7 @@
       "kickoff": "2026-11-29T18:00:00-03:00",
       "kickoffMs": 1795986000000,
       "time": "18:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "TNTSportsPremium.cl",
         "TNTSports.cl"
@@ -344,7 +344,7 @@
       "kickoff": "2026-11-29T18:00:00-03:00",
       "kickoffMs": 1795986000000,
       "time": "18:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "TNTSportsPremium.cl",
         "TNTSports.cl"
