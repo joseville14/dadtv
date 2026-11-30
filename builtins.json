@@ -215,8 +215,9 @@
       "name": "DSports",
       "tvgId": "DSports.us",
       "urls": [
+        "http://201.240.104.137:8000/play/a0h7/index.m3u8",
         "http://186.148.196.250:81/play/a0o4/index.m3u8",
-        "http://38.210.3.64:8090/play/a0p6/index.m3u8",
+        "http://45.186.254.75:8000/play/a0en/index.m3u8",
         "http://181.224.255.210:8001/play/a0s8/index.m3u8"
       ],
       "group": "Chile",
@@ -228,9 +229,9 @@
       "name": "DirecTV Sports 2",
       "tvgId": "DIRECTVSports2.cl",
       "urls": [
-        "http://45.134.141.161:2200/ARG/DTV_SP2/tracks-v1a1/mono.m3u8",
         "http://38.190.100.202:8000/play/a05m/index.m3u8",
-        "http://201.240.104.137:8000/play/dtv2/index.m3u8"
+        "http://201.240.104.137:8000/play/dtv2/index.m3u8",
+        "http://45.134.141.161:2200/ARG/DTV_SP2/tracks-v1a1/mono.m3u8"
       ],
       "group": "Chile",
       "country": "cl",
@@ -242,6 +243,8 @@
       "tvgId": "DIRECTVSports+.cl",
       "urls": [
         "http://38.190.100.202:8000/play/a09q/index.m3u8",
+        "http://190.117.20.37:8000/play/a0hx/index.m3u8",
+        "http://45.224.96.220:18000/play/a0bp/index.m3u8",
         "http://201.240.104.137:8000/play/dtvmas/index.m3u8"
       ],
       "group": "Chile",
