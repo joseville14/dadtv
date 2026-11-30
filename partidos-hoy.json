@@ -1,7 +1,7 @@
 {
   "date": "2026-11-30",
   "tz": "America/Santiago",
-  "builtAt": "2026-11-30T16:07:17-03:00",
+  "builtAt": "2026-11-30T18:06:18-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
@@ -29,7 +29,7 @@
       "kickoff": "2026-11-30T14:30:00-03:00",
       "kickoffMs": 1796059800000,
       "time": "14:30",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPN2.ar",
       "bind": "epg"
     },
@@ -42,7 +42,7 @@
       "kickoff": "2026-11-30T15:00:00-03:00",
       "kickoffMs": 1796061600000,
       "time": "15:00",
-      "status": "in",
+      "status": "post",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -61,7 +61,7 @@
       "kickoff": "2026-11-30T16:45:00-03:00",
       "kickoffMs": 1796067900000,
       "time": "16:45",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPN2.ar",
       "bind": "epg"
     },
@@ -74,7 +74,7 @@
       "kickoff": "2026-11-30T17:00:00-03:00",
       "kickoffMs": 1796068800000,
       "time": "17:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPN3.ar",
       "bind": "epg"
     },
