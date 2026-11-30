@@ -400,6 +400,7 @@
       "name": "TNT Sports Premium",
       "tvgId": "TNTSports.ar",
       "urls": [
+        "http://192.168.100.53:8178/tnt-ar.m3u8",
         "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8"
       ],
       "group": "Argentina",

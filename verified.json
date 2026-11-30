@@ -4991,15 +4991,16 @@
   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021.svg/960px-TNT_Sports_2021.svg.png",
   "tvgId": "TNTSports.ar",
   "urls": [
+   "http://192.168.100.53:8178/tnt-ar.m3u8",
    "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8"
   ],
   "w": 1920,
   "h": 1080,
   "vcodec": "h264",
   "acodec": "aac",
-  "nstreams": 1,
+  "nstreams": 2,
   "geo": "likely",
-  "cdn": "45.184.109.10",
+  "cdn": "192.168.100.53",
   "srcs": [
    "builtins"
   ]
