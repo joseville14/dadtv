@@ -281,32 +281,6 @@
   ]
  },
  {
-  "name": "13 Humor",
-  "cats": [
-   "chile"
-  ],
-  "country": "cl",
-  "group": "Chile",
-  "logo": "https://i.imgur.com/KvMuTzN.png",
-  "tvgId": "13Humor.cl",
-  "urls": [
-   "https://origin.dpsgo.com/ssai/event/cKWySXKgSK-SzlJmESkOWw/master.m3u8"
-  ],
-  "w": 1920,
-  "h": 1080,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "unproven",
-  "cdn": "dpsgo.com",
-  "srcs": [
-   "dearbulut-cl",
-   "herberthe-o_all",
-   "iptvorg-cl",
-   "iptvorg-index"
-  ]
- },
- {
   "name": "13 Realities",
   "cats": [
    "chile"
@@ -1127,32 +1101,6 @@
   "nstreams": 1,
   "geo": "unproven",
   "cdn": "ipstream.cl",
-  "srcs": [
-   "dearbulut-cl",
-   "herberthe-o_all",
-   "iptvorg-cl",
-   "iptvorg-index"
-  ]
- },
- {
-  "name": "Emocion TV",
-  "cats": [
-   "chile"
-  ],
-  "country": "cl",
-  "group": "Chile",
-  "logo": "https://i.imgur.com/OJ3omla.jpeg",
-  "tvgId": "EmocionTV.cl",
-  "urls": [
-   "https://v1.tustreaming.cl/emociontv/index.m3u8"
-  ],
-  "w": 1280,
-  "h": 720,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "unproven",
-  "cdn": "tustreaming.cl",
   "srcs": [
    "dearbulut-cl",
    "herberthe-o_all",
@@ -3305,7 +3253,7 @@
   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Cine.ar_logo.png/512px-Cine.ar_logo.png",
   "tvgId": "CineAR.ar",
   "urls": [
-   "http://138.59.227.20:8000/play/a069/index.m3u8"
+   "http://181.115.239.66:8000/play/a02x/index.m3u8"
   ],
   "w": 528,
   "h": 480,
@@ -3313,7 +3261,7 @@
   "acodec": "aac",
   "nstreams": 1,
   "geo": "cl",
-  "cdn": "138.59.227.20",
+  "cdn": "181.115.239.66",
   "srcs": [
    "verified-manual"
   ]
@@ -3429,29 +3377,6 @@
    "iptvorg-ar",
    "iptvorg-index",
    "iptvorg-news"
-  ]
- },
- {
-  "name": "Encuentro",
-  "cats": [
-   "argentina"
-  ],
-  "country": "ar",
-  "group": "Argentina",
-  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Canal_Encuentro_logo_2020.svg/512px-Canal_Encuentro_logo_2020.svg.png",
-  "tvgId": "Encuentro.ar",
-  "urls": [
-   "http://158.172.155.130:8000/play/a00n/index.m3u8"
-  ],
-  "w": 528,
-  "h": 480,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "cl",
-  "cdn": "158.172.155.130",
-  "srcs": [
-   "verified-manual"
   ]
  },
  {
@@ -3819,32 +3744,6 @@
   ]
  },
  {
-  "name": "Canal 6 Posadas",
-  "cats": [
-   "argentina"
-  ],
-  "country": "ar",
-  "group": "Argentina",
-  "logo": "https://i.imgur.com/OamBiS5.png",
-  "tvgId": "Canal6Posadas.ar",
-  "urls": [
-   "https://iptv.ixfo.com.ar:30443/live/c6digital/playlist.m3u8"
-  ],
-  "w": 1280,
-  "h": 720,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "unproven",
-  "cdn": "com.ar",
-  "srcs": [
-   "dearbulut-ar",
-   "herberthe-o_all",
-   "iptvorg-ar",
-   "iptvorg-index"
-  ]
- },
- {
   "name": "Canal 7 Jujuy",
   "cats": [
    "argentina"
@@ -3988,32 +3887,6 @@
   ],
   "w": 1280,
   "h": 720,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "unproven",
-  "cdn": "streamconex.com",
-  "srcs": [
-   "dearbulut-ar",
-   "herberthe-o_all",
-   "iptvorg-ar",
-   "iptvorg-index"
-  ]
- },
- {
-  "name": "Canal 79 Santa Clara del Mar",
-  "cats": [
-   "argentina"
-  ],
-  "country": "ar",
-  "group": "Argentina",
-  "logo": "https://i.imgur.com/I93ypGY.png",
-  "tvgId": "Canal79SantaClaradelMar.ar",
-  "urls": [
-   "https://streamconex.com:19360/santaclara-1/santaclara-1.m3u8"
-  ],
-  "w": 1920,
-  "h": 1080,
   "vcodec": "h264",
   "acodec": "aac",
   "nstreams": 1,
@@ -4247,14 +4120,13 @@
   "logo": "https://i.imgur.com/cJHP7bU.png",
   "tvgId": "ElNueve.ar",
   "urls": [
-   "http://181.115.239.66:8000/play/a00k/index.m3u8",
-   "http://138.59.227.20:8000/play/a08k/index.m3u8"
+   "http://181.115.239.66:8000/play/a00k/index.m3u8"
   ],
   "w": 1280,
   "h": 1080,
   "vcodec": "h264",
   "acodec": "aac",
-  "nstreams": 2,
+  "nstreams": 1,
   "geo": "global",
   "cdn": "181.115.239.66",
   "srcs": [
@@ -4272,16 +4144,17 @@
   "logo": "https://i.imgur.com/TrgBAdA.png",
   "tvgId": "ElTrece.ar",
   "urls": [
-   "http://138.59.227.20:8000/play/a07b/index.m3u8",
+   "https://livetrx01.vodgc.net/eltrecetv/index.m3u8",
+   "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/23.m3u8",
    "http://45.170.130.224:8000/play/a050/index.m3u8"
   ],
-  "w": 1280,
+  "w": 1920,
   "h": 1080,
   "vcodec": "h264",
   "acodec": "aac",
-  "nstreams": 2,
+  "nstreams": 3,
   "geo": "global",
-  "cdn": "138.59.227.20",
+  "cdn": "livetrx01.vodgc.net",
   "srcs": [
    "dearbulut-ar",
    "musthave"
@@ -4662,18 +4535,16 @@
   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png",
   "tvgId": "Telefe.ar",
   "urls": [
-   "http://138.59.227.20:8000/play/a08a/index.m3u8",
    "http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8",
-   "http://158.172.155.130:8000/play/a00h/index.m3u8",
    "http://192.168.100.53:8178/telefe-noticias.m3u8"
   ],
   "w": 1280,
   "h": 1080,
   "vcodec": "h264",
   "acodec": "aac",
-  "nstreams": 4,
+  "nstreams": 2,
   "geo": "likely",
-  "cdn": "177.53.153.207",
+  "cdn": "45.134.141.161",
   "srcs": [
    "dearbulut-ar",
    "musthave"
@@ -4900,14 +4771,13 @@
   "tvgId": "FoxSports.ar",
   "urls": [
    "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8",
-   "http://177.53.153.207:8000/play/a008/index.m3u8",
-   "http://138.59.227.20:8000/play/a085/index.m3u8"
+   "http://177.53.153.207:8000/play/a008/index.m3u8"
   ],
   "w": 1920,
   "h": 1080,
   "vcodec": "h264",
   "acodec": "aac",
-  "nstreams": 3,
+  "nstreams": 2,
   "geo": "global",
   "cdn": "45.184.109.10",
   "srcs": [
@@ -5016,14 +4886,13 @@
   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/ESPN2_logo.svg/960px-ESPN2_logo.svg.png",
   "tvgId": "ESPN2.ar",
   "urls": [
-   "http://181.115.239.66:8000/play/a00m/index.m3u8",
-   "http://138.59.227.20:8000/play/a098/index.m3u8"
+   "http://181.115.239.66:8000/play/a00m/index.m3u8"
   ],
   "w": 1280,
   "h": 1080,
   "vcodec": "h264",
   "acodec": "aac",
-  "nstreams": 2,
+  "nstreams": 1,
   "geo": "likely",
   "cdn": "181.115.239.66",
   "srcs": [
@@ -5043,14 +4912,13 @@
   "tvgId": "ESPN3.ar",
   "urls": [
    "http://181.115.239.66:8000/play/a00o/index.m3u8",
-   "http://190.61.101.11:7050/play/a05d/index.m3u8",
-   "http://138.59.227.20:8000/play/a09a/index.m3u8"
+   "http://190.61.101.11:7050/play/a05d/index.m3u8"
   ],
   "w": 1280,
   "h": 720,
   "vcodec": "h264",
   "acodec": "aac",
-  "nstreams": 3,
+  "nstreams": 2,
   "geo": "likely",
   "cdn": "181.115.239.66",
   "srcs": [
@@ -5095,8 +4963,6 @@
   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
   "tvgId": "ESPN4.ar",
   "urls": [
-   "http://138.59.227.20:8000/play/a084/index.m3u8",
-   "http://177.53.153.207:8000/play/a00v/index.m3u8",
    "http://181.115.239.66:8000/play/a05x/index.m3u8",
    "http://200.59.191.177:8000/play/a0pz/index.m3u8",
    "http://190.108.83.69:8000/play/a04h/index.m3u8",
@@ -5105,10 +4971,10 @@
   "w": 1280,
   "h": 720,
   "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 6,
+  "acodec": "mp2",
+  "nstreams": 4,
   "geo": "likely",
-  "cdn": "138.59.227.20",
+  "cdn": "181.115.239.66",
   "srcs": [
    "herberthe-all",
    "musthave"
@@ -5125,16 +4991,15 @@
   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021.svg/960px-TNT_Sports_2021.svg.png",
   "tvgId": "TNTSports.ar",
   "urls": [
-   "http://138.59.227.20:8000/play/a06z/index.m3u8",
    "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8"
   ],
-  "w": 1280,
+  "w": 1920,
   "h": 1080,
   "vcodec": "h264",
   "acodec": "aac",
-  "nstreams": 2,
+  "nstreams": 1,
   "geo": "likely",
-  "cdn": "138.59.227.20",
+  "cdn": "45.184.109.10",
   "srcs": [
    "builtins"
   ]
@@ -5203,14 +5068,13 @@
   "logo": "https://i.imgur.com/Jt7dOQm.png",
   "tvgId": "AmericaTV.ar",
   "urls": [
-   "http://181.115.239.66:8000/play/a00i/index.m3u8",
-   "http://138.59.227.20:8000/play/a094/index.m3u8"
+   "http://181.115.239.66:8000/play/a00i/index.m3u8"
   ],
   "w": 1920,
   "h": 1080,
   "vcodec": "h264",
   "acodec": "aac",
-  "nstreams": 2,
+  "nstreams": 1,
   "geo": "likely",
   "cdn": "181.115.239.66",
   "srcs": [
@@ -5255,14 +5119,13 @@
   "urls": [
    "https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8",
    "http://181.115.239.66:8000/play/a011/index.m3u8",
-   "http://138.59.227.20:8000/play/a06x/index.m3u8",
    "http://m3u.tvcluboficial.com/free/ReachBot/Kip/1143.m3u8"
   ],
   "w": 1920,
   "h": 1080,
   "vcodec": "h264",
   "acodec": "aac",
-  "nstreams": 4,
+  "nstreams": 3,
   "geo": "likely",
   "cdn": "vodgc.net",
   "srcs": [
@@ -5332,14 +5195,13 @@
   "tvgId": "FoxSports2.ar",
   "urls": [
    "http://181.115.239.66:8000/play/a00p/index.m3u8",
-   "http://177.53.153.207:8000/play/a006/index.m3u8",
-   "http://138.59.227.20:8000/play/a09b/index.m3u8"
+   "http://177.53.153.207:8000/play/a006/index.m3u8"
   ],
   "w": 1280,
   "h": 1080,
   "vcodec": "h264",
   "acodec": "aac",
-  "nstreams": 3,
+  "nstreams": 2,
   "geo": "likely",
   "cdn": "181.115.239.66",
   "srcs": [
@@ -5416,31 +5278,6 @@
   "cdn": "lan",
   "srcs": [
    "youtube-refresh"
-  ]
- },
- {
-  "name": "DeporTV",
-  "cats": [
-   "argentina",
-   "futbol"
-  ],
-  "country": "ar",
-  "group": "Argentina",
-  "logo": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Deportv.svg",
-  "tvgId": "DeporTV.ar",
-  "urls": [
-   "http://138.59.227.20:8000/play/a07f/index.m3u8",
-   "http://177.53.153.207:8000/play/a00r/index.m3u8"
-  ],
-  "w": 720,
-  "h": 480,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 2,
-  "geo": "likely",
-  "cdn": "138.59.227.20",
-  "srcs": [
-   "musthave"
   ]
  },
  {
@@ -5594,16 +5431,15 @@
   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/TNT_Novelas_2025.svg/1920px-TNT_Novelas_2025.svg.png",
   "tvgId": "TNTNovelas.co",
   "urls": [
-   "http://158.172.155.130:8000/play/a0at/index.m3u8",
    "http://190.93.224.42/TNT-NOVELAS/index.m3u8"
   ],
-  "w": 1280,
+  "w": 1920,
   "h": 1080,
   "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 2,
+  "acodec": "mp2",
+  "nstreams": 1,
   "geo": "global",
-  "cdn": "158.172.155.130",
+  "cdn": "190.93.224.42",
   "srcs": [
    "fresh-leads-20261113"
   ]
