@@ -1,7 +1,7 @@
 {
   "date": "2026-12-01",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-01T18:06:52-03:00",
+  "builtAt": "2026-12-01T20:06:18-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
@@ -29,7 +29,7 @@
       "kickoff": "2026-12-01T17:00:00-03:00",
       "kickoffMs": 1796155200000,
       "time": "17:00",
-      "status": "in",
+      "status": "post",
       "tvgId": "SkySportsPremierLeague.uk",
       "bind": "epg"
     },
