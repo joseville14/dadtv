@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-02T18:07:35-03:00",
+  "builtAt": "2026-12-02T20:06:17-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
@@ -42,7 +42,7 @@
       "kickoff": "2026-12-02T16:30:00-03:00",
       "kickoffMs": 1796239800000,
       "time": "16:30",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPN.cl",
       "bind": "epg"
     },
@@ -55,7 +55,7 @@
       "kickoff": "2026-12-02T16:30:00-03:00",
       "kickoffMs": 1796239800000,
       "time": "16:30",
-      "status": "in",
+      "status": "post",
       "maybe": [
         "SkySportsPremierLeague.uk",
         "ESPN.cl",
@@ -73,7 +73,7 @@
       "kickoff": "2026-12-02T16:30:00-03:00",
       "kickoffMs": 1796239800000,
       "time": "16:30",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPN2.ar",
       "bind": "epg"
     },
@@ -86,7 +86,7 @@
       "kickoff": "2026-12-02T16:30:00-03:00",
       "kickoffMs": 1796239800000,
       "time": "16:30",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPN2.br",
       "bind": "epg"
     },
@@ -99,7 +99,7 @@
       "kickoff": "2026-12-02T17:15:00-03:00",
       "kickoffMs": 1796242500000,
       "time": "17:15",
-      "status": "in",
+      "status": "post",
       "maybe": [
         "SkySportsPremierLeague.uk",
         "ESPN.cl",
@@ -117,7 +117,7 @@
       "kickoff": "2026-12-02T17:15:00-03:00",
       "kickoffMs": 1796242500000,
       "time": "17:15",
-      "status": "in",
+      "status": "post",
       "maybe": [
         "SkySportsPremierLeague.uk",
         "ESPN.cl",
@@ -135,7 +135,7 @@
       "kickoff": "2026-12-02T17:15:00-03:00",
       "kickoffMs": 1796242500000,
       "time": "17:15",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPN2.cl",
       "bind": "epg"
     },
@@ -148,7 +148,7 @@
       "kickoff": "2026-12-02T17:15:00-03:00",
       "kickoffMs": 1796242500000,
       "time": "17:15",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPN2.br",
       "bind": "epg"
     },
@@ -161,7 +161,7 @@
       "kickoff": "2026-12-02T17:30:00-03:00",
       "kickoffMs": 1796243400000,
       "time": "17:30",
-      "status": "in",
+      "status": "post",
       "tvgId": "DSports.us",
       "bind": "epg"
     },
