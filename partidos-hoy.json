@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-02T14:07:35-03:00",
+  "builtAt": "2026-12-02T16:06:17-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
@@ -14,7 +14,7 @@
     "uefa.champions": "ok 0",
     "uefa.europa": "ok 0",
     "mex.1": "ok 1",
-    "usa.1": "ok 7",
+    "usa.1": "ok 2",
     "uru.1": "ok 0",
     "bra.1": "ok 10",
     "nhl": "ok 3"
@@ -29,7 +29,7 @@
       "kickoff": "2026-12-02T15:00:00-03:00",
       "kickoffMs": 1796234400000,
       "time": "15:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPN4.ar",
       "bind": "epg"
     },
@@ -175,17 +175,6 @@
       "kickoffMs": 1796256000000,
       "time": "21:00",
       "status": "pre"
-    },
-    {
-      "id": "401933720",
-      "slug": "usa.1",
-      "league": "MLS",
-      "home": "Inter Miami CF",
-      "away": "Columbus Crew",
-      "kickoff": "2026-12-02T21:30:00-03:00",
-      "kickoffMs": 1796257800000,
-      "time": "21:30",
-      "status": "post"
     },
     {
       "id": "401841338",
@@ -417,39 +406,6 @@
       "bind": "guess"
     },
     {
-      "id": "401933718",
-      "slug": "usa.1",
-      "league": "MLS",
-      "home": "Chicago Fire FC",
-      "away": "Charlotte FC",
-      "kickoff": "2026-12-02T22:00:00-03:00",
-      "kickoffMs": 1796259600000,
-      "time": "22:00",
-      "status": "post"
-    },
-    {
-      "id": "401933716",
-      "slug": "usa.1",
-      "league": "MLS",
-      "home": "FC Dallas",
-      "away": "Portland Timbers",
-      "kickoff": "2026-12-02T22:00:00-03:00",
-      "kickoffMs": 1796259600000,
-      "time": "22:00",
-      "status": "post"
-    },
-    {
-      "id": "401933736",
-      "slug": "usa.1",
-      "league": "MLS",
-      "home": "Nashville SC",
-      "away": "FC Cincinnati",
-      "kickoff": "2026-12-02T22:00:00-03:00",
-      "kickoffMs": 1796259600000,
-      "time": "22:00",
-      "status": "post"
-    },
-    {
       "id": "401892841",
       "slug": "nhl",
       "league": "NHL",
@@ -494,17 +450,6 @@
         "ClaroSports.mx"
       ],
       "bind": "guess"
-    },
-    {
-      "id": "401933717",
-      "slug": "usa.1",
-      "league": "MLS",
-      "home": "Vancouver Whitecaps",
-      "away": "Real Salt Lake",
-      "kickoff": "2026-12-02T23:00:00-03:00",
-      "kickoffMs": 1796263200000,
-      "time": "23:00",
-      "status": "post"
     },
     {
       "id": "401892842",
