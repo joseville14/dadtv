@@ -8,7 +8,6 @@
       "tvgId": "ChileVision.cl",
       "urls": [
         "https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/chv/chv.smil/playlist.m3u8",
-        "http://8.242.201.225:30035/play/2010/index.m3u8",
         "http://190.60.59.60:8000/play/a0t7/index.m3u8",
         "http://205.235.6.29:8000/play/a10w/index.m3u8",
         "http://186.148.196.250:81/play/a0co/index.m3u8",
@@ -23,8 +22,8 @@
       "name": "TVN",
       "tvgId": "TVN.cl",
       "urls": [
-        "http://8.242.201.225:30035/play/2008/index.m3u8",
         "https://iptv.bitred.cl/tvn/index.m3u8",
+        "http://38.3.176.165:15002/play/a16y/index.m3u8",
         "http://190.61.42.218:9000/play/a090/index.m3u8",
         "http://200.59.191.177:8000/play/a0oc/index.m3u8",
         "http://190.60.59.60:8000/play/a0t6/index.m3u8",
@@ -50,9 +49,10 @@
       "name": "Canal 13",
       "tvgId": "Canal13.cl",
       "urls": [
-        "http://8.242.201.225:30035/play/2011/index.m3u8",
         "http://181.115.239.66:8000/play/a06n/index.m3u8",
-        "http://179.51.136.19:8000/play/a1l2/index.m3u8"
+        "http://38.3.176.165:15002/play/a00p/index.m3u8",
+        "http://177.53.152.117:8000/play/a02k/index.m3u8",
+        "http://190.108.83.69:8000/play/a02v/index.m3u8"
       ],
       "group": "Chile",
       "country": "cl",
@@ -72,9 +72,8 @@
       "name": "La Red",
       "tvgId": "LaRed.cl",
       "urls": [
-        "http://8.242.201.225:30035/play/2007/index.m3u8",
-        "http://38.210.3.64:8090/play/a0li/index.m3u8",
-        "http://38.226.49.253:8000/play/a08f/index.m3u8"
+        "http://181.78.88.113:9800/play/a09n/index.m3u8",
+        "http://200.59.191.177:8000/play/a0o4/index.m3u8"
       ],
       "group": "Chile",
       "country": "cl",
@@ -85,7 +84,8 @@
       "name": "NTV",
       "tvgId": "NTV.cl",
       "urls": [
-        "http://8.242.201.225:30035/play/2005/index.m3u8"
+        "http://181.78.88.113:9800/play/a0ak/index.m3u8",
+        "http://38.3.176.165:15002/play/a149/index.m3u8"
       ],
       "group": "Chile",
       "country": "cl",
@@ -115,15 +115,7 @@
     {
       "name": "TNT Sports Chile",
       "tvgId": "TNTSports.cl",
-      "urls": [
-        "http://181.79.87.130:8000/play/a0e0/index.m3u8",
-        "http://38.224.231.176:8000/play/a023/index.m3u8",
-        "http://190.60.59.60:8000/play/a0s4/index.m3u8",
-        "http://181.79.87.132:8000/play/a0e0/index.m3u8",
-        "http://205.235.6.29:8000/play/a0xa/index.m3u8?hls",
-        "http://186.148.196.250:81/play/a0of/index.m3u8",
-        "http://186.148.163.17:8000/play/a0ai/index.m3u8"
-      ],
+      "urls": [],
       "group": "Chile",
       "country": "cl",
       "isSport": true,
@@ -133,14 +125,11 @@
       "name": "ESPN Premium Chile",
       "tvgId": "ESPNPremium.cl",
       "urls": [
-        "http://186.148.196.250:81/play/a0cx/index.m3u8",
-        "http://190.108.83.69:8000/play/a03w/index.m3u8",
-        "http://38.210.3.64:8090/play/a0ke/index.m3u8",
-        "http://181.78.197.59:8000/play/a09l/index.m3u8",
-        "http://179.51.136.19:8000/play/a1ml/index.m3u8",
-        "http://181.78.106.127:5000/play/ca027/index.m3u8",
-        "http://205.235.6.29:8000/play/a0wl/index.m3u8",
-        "http://200.59.191.177:8000/play/a0ko/index.m3u8"
+        "http://201.240.104.137:8000/play/espnpre/index.m3u8",
+        "http://181.78.88.113:9800/play/a0bg/index.m3u8",
+        "http://177.53.152.117:8000/play/a016/index.m3u8",
+        "http://38.224.231.176:8000/play/a03a/index.m3u8",
+        "http://186.148.163.17:8000/play/a0ay/index.m3u8"
       ],
       "group": "Chile",
       "country": "cl",
@@ -202,9 +191,9 @@
       "name": "ESPN 7 Chile",
       "tvgId": "ESPN7.cl",
       "urls": [
-        "http://8.242.201.225:30035/play/2226/index.m3u8",
         "http://181.78.8.199:8000/play/a0ki/index.m3u8",
-        "http://38.210.3.64:8090/play/a0e6/index.m3u8"
+        "http://38.210.3.64:8090/play/a0e6/index.m3u8",
+        "http://38.3.176.165:15002/play/a0hc/index.m3u8"
       ],
       "group": "Chile",
       "country": "cl",
@@ -230,8 +219,7 @@
       "tvgId": "DIRECTVSports2.cl",
       "urls": [
         "http://38.190.100.202:8000/play/a05m/index.m3u8",
-        "http://201.240.104.137:8000/play/dtv2/index.m3u8",
-        "http://45.134.141.161:2200/ARG/DTV_SP2/tracks-v1a1/mono.m3u8"
+        "http://201.240.104.137:8000/play/dtv2/index.m3u8"
       ],
       "group": "Chile",
       "country": "cl",
@@ -256,7 +244,8 @@
       "name": "Telefe",
       "tvgId": "Telefe.ar",
       "urls": [
-        "http://45.134.141.161:2200/ARG/TELEFE_HD/index.m3u8",
+        "http://181.224.255.210:8001/play/a0q5/index.m3u8",
+        "http://181.78.197.59:8000/play/a070/index.m3u8",
         "http://192.168.100.53:8178/telefe-noticias.m3u8"
       ],
       "group": "Argentina",
@@ -303,9 +292,13 @@
       "name": "ESPN Premium",
       "tvgId": "ESPNPremium.ar",
       "urls": [
-        "http://8.242.201.225:30035/play/a0vm/index.m3u8",
-        "http://45.224.96.220:18000/play/a0bf/index.m3u8",
-        "http://45.134.141.161:2200/ARG/ESPN_Premium_Argentina_HD/tracks-v1a1/mono.m3u8"
+        "http://186.148.196.250:81/play/a0cx/index.m3u8",
+        "http://38.3.176.165:15002/play/a138/index.m3u8",
+        "http://190.108.83.69:8000/play/a03w/index.m3u8",
+        "http://38.210.3.64:8090/play/a0ke/index.m3u8",
+        "http://205.235.6.29:8000/play/a0wl/index.m3u8",
+        "http://181.78.197.59:8000/play/a09l/index.m3u8",
+        "http://200.59.191.177:8000/play/a0ko/index.m3u8"
       ],
       "group": "Argentina",
       "country": "ar",
@@ -390,9 +383,9 @@
       "name": "ESPN 7",
       "tvgId": "ESPN7.ar",
       "urls": [
-        "http://8.242.201.225:30035/play/2226/index.m3u8",
         "http://181.78.8.199:8000/play/a0ki/index.m3u8",
-        "http://38.210.3.64:8090/play/a0e6/index.m3u8"
+        "http://38.210.3.64:8090/play/a0e6/index.m3u8",
+        "http://38.3.176.165:15002/play/a0hc/index.m3u8"
       ],
       "group": "Argentina",
       "country": "ar",
@@ -415,8 +408,9 @@
       "name": "Fox Sports",
       "tvgId": "FoxSports.ar",
       "urls": [
-        "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8",
-        "http://177.53.153.207:8000/play/a008/index.m3u8"
+        "http://38.3.176.165:15002/play/a19h/index.m3u8",
+        "http://177.53.153.207:8000/play/a008/index.m3u8",
+        "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8"
       ],
       "group": "Argentina",
       "country": "ar",
@@ -560,7 +554,7 @@
       "name": "Meridiano TV",
       "tvgId": "MeridianoTV.ve",
       "urls": [
-        "http://167.249.23.102:8000/play/a0hc/index.m3u8"
+        "http://181.78.8.199:8000/play/a0l4/index.m3u8"
       ],
       "group": "Deportes",
       "country": "ve",
@@ -755,8 +749,7 @@
       "name": "CBS",
       "tvgId": "CBS.us",
       "urls": [
-        "http://4.30.180.36:8420/cbs/index.m3u8?token=test",
-        "https://aegis-cloudfront-1.tubi.video/d8fc1d6c-fd55-45c8-973b-b7327ee1a6e0/playlist.m3u8"
+        "http://4.30.180.36:8420/cbs/index.m3u8?token=test"
       ],
       "group": "USA",
       "country": "us",
@@ -801,7 +794,6 @@
         "http://181.119.177.253:8000/play/a0cu/index.m3u8",
         "http://168.228.44.241:9997/play/a01n/index.m3u8",
         "http://181.78.106.127:5000/play/ca006/index.m3u8",
-        "http://167.249.23.102:8000/play/Univision-HD/index.m3u8",
         "http://168.228.44.241:9997/play/a09d/index.m3u8"
       ],
       "group": "USA",
@@ -816,9 +808,7 @@
         "https://nbculocallive.akamaized.net/hls/live/2037499/puertorico/stream1/master_1080.m3u8",
         "https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/adcee832-5511-4ed1-bcef-58616c0f530f/4.m3u8",
         "http://181.78.197.59:8000/play/a06x/index.m3u8",
-        "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/54.m3u8",
         "http://181.119.177.253:8000/play/a0dh/index.m3u8",
-        "http://8.242.201.225:30035/play/1074/index.m3u8",
         "http://200.59.191.177:8000/play/a0kz/index.m3u8"
       ],
       "group": "USA",
@@ -1222,7 +1212,6 @@
       "name": "Teletrak TV",
       "tvgId": "TeletrakTV.cl",
       "urls": [
-        "http://8.242.201.225:30035/play/1031/index.m3u8",
         "https://teletraktv.janus.cl/playlist/stream.m3u8"
       ],
       "group": "Chile",
@@ -1388,7 +1377,6 @@
       "tvgId": "HBO.cl",
       "urls": [
         "http://168.228.44.241:9997/play/a00b/index.m3u8",
-        "http://167.249.23.102:8000/play/HBOHD/index.m3u8",
         "http://138.59.177.78:9999/play/a098/index.m3u8",
         "http://190.108.83.69:8000/play/a035/index.m3u8",
         "http://38.226.49.253:8000/play/a067/index.m3u8",
@@ -1406,9 +1394,7 @@
         "http://45.171.64.30:6060/play/a00i/index.m3u8",
         "http://181.78.106.127:5000/play/a0on/index.m3u8",
         "http://38.190.100.202:8000/play/a04d/index.m3u8",
-        "http://38.224.231.176:8000/play/a09m/index.m3u8",
         "http://168.228.44.241:9997/play/a00c/index.m3u8",
-        "http://167.249.23.102:8000/play/a07g/index.m3u8",
         "http://45.5.117.187:8000/play/a06w/index.m3u8"
       ],
       "group": "HBO",
@@ -1421,8 +1407,6 @@
       "urls": [
         "http://181.119.177.253:8000/play/a00z/index.m3u8",
         "http://190.61.101.11:7050/play/a050/index.m3u8",
-        "http://8.242.201.225:30035/play/2135/index.m3u8",
-        "http://8.242.201.225:30035/play/1135/index.m3u8",
         "http://190.108.83.69:8000/play/a06b/index.m3u8"
       ],
       "group": "HBO",
@@ -1433,7 +1417,9 @@
       "name": "HBO Family",
       "tvgId": "HBOFamily.cl",
       "urls": [
-        "http://8.242.201.225:30035/play/2159/index.m3u8",
+        "http://181.119.177.253:8000/play/a010/index.m3u8",
+        "http://168.228.44.241:9997/play/a00e/index.m3u8",
+        "http://181.78.197.59:8000/play/a07g/index.m3u8",
         "http://190.108.83.69:8000/play/a03x/index.m3u8"
       ],
       "group": "HBO",
@@ -1444,8 +1430,8 @@
       "name": "HBO Xtreme",
       "tvgId": "HBOXtreme.cl",
       "urls": [
-        "http://8.242.201.225:30035/play/2136/index.m3u8",
         "http://190.108.83.69:8000/play/a03y/index.m3u8",
+        "http://38.3.176.165:15002/play/a17b/index.m3u8",
         "http://190.61.42.218:9000/play/a00x/index.m3u8"
       ],
       "group": "HBO",
@@ -1490,7 +1476,7 @@
       "name": "Cinemax",
       "tvgId": "Cinemax.cl",
       "urls": [
-        "http://8.242.201.225:30035/play/2045/index.m3u8",
+        "http://38.3.176.165:15002/play/a15x/index.m3u8",
         "http://181.119.177.253:8000/play/a0ei/index.m3u8",
         "http://190.108.83.69:8000/play/a06s/index.m3u8",
         "http://190.61.42.218:9000/play/a01q/index.m3u8"
@@ -1504,7 +1490,6 @@
       "tvgId": "AMC.cl",
       "urls": [
         "http://168.228.44.241:9997/play/a03y/index.m3u8",
-        "http://167.249.23.102:8000/play/a0gh/index.m3u8",
         "http://190.61.42.218:9000/play/a069/index.m3u8"
       ],
       "group": "HBO",
@@ -1515,7 +1500,7 @@
       "name": "Universal TV",
       "tvgId": "UniversalTV.cl",
       "urls": [
-        "http://8.242.201.225:30035/play/2041/index.m3u8",
+        "http://38.3.176.165:15002/play/a0p6/index.m3u8",
         "http://190.61.42.218:9000/play/a00g/index.m3u8"
       ],
       "group": "HBO",
@@ -1526,8 +1511,9 @@
       "name": "Warner TV",
       "tvgId": "WarnerTV.cl",
       "urls": [
-        "http://8.242.201.225:30035/play/2037/index.m3u8",
-        "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8",
+        "http://168.228.44.241:9997/play/a03b/index.m3u8",
+        "http://181.119.177.253:8000/play/a0eg/index.m3u8",
+        "http://181.78.197.59:8000/play/a07s/index.m3u8",
         "http://190.61.42.218:9000/play/a04d/index.m3u8"
       ],
       "group": "HBO",
@@ -1597,9 +1583,9 @@
       "name": "Sky Sports LaLiga",
       "tvgId": "SkySportsLaLiga.mx",
       "urls": [
-        "http://45.228.234.9:8000/play/a06b/index.m3u8",
-        "http://167.249.23.102:8000/play/a0ie/index.m3u8",
-        "http://181.119.177.253:8000/play/a0dz/index.m3u8"
+        "http://181.119.177.253:8000/play/a0dz/index.m3u8",
+        "http://190.61.101.11:7050/play/a04g/index.m3u8",
+        "http://181.78.106.127:5000/play/ca030/index.m3u8"
       ],
       "group": "LaLiga",
       "country": "mx",
@@ -1633,7 +1619,6 @@
       "name": "Band Sports",
       "tvgId": "BandSports.br",
       "urls": [
-        "http://170.83.49.66:8083/BANDSPORTSHD/index.m3u8",
         "http://170.83.16.50/BAND_SPORTS/index.m3u8",
         "http://131.196.103.111:8089/BANDSPORTS/index.m3u8"
       ],
