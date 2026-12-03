@@ -1,7 +1,7 @@
 {
   "date": "2026-12-02",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-02T20:06:17-03:00",
+  "builtAt": "2026-12-02T22:06:21-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
@@ -174,7 +174,7 @@
       "kickoff": "2026-12-02T21:00:00-03:00",
       "kickoffMs": 1796256000000,
       "time": "21:00",
-      "status": "pre"
+      "status": "in"
     },
     {
       "id": "401841338",
@@ -185,7 +185,7 @@
       "kickoff": "2026-12-02T21:30:00-03:00",
       "kickoffMs": 1796257800000,
       "time": "21:30",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SporTV.br",
         "SporTV2.br",
@@ -206,7 +206,7 @@
       "kickoff": "2026-12-02T21:30:00-03:00",
       "kickoffMs": 1796257800000,
       "time": "21:30",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SporTV.br",
         "SporTV2.br",
@@ -227,7 +227,7 @@
       "kickoff": "2026-12-02T21:30:00-03:00",
       "kickoffMs": 1796257800000,
       "time": "21:30",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SporTV.br",
         "SporTV2.br",
@@ -248,7 +248,7 @@
       "kickoff": "2026-12-02T21:30:00-03:00",
       "kickoffMs": 1796257800000,
       "time": "21:30",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SporTV.br",
         "SporTV2.br",
@@ -269,7 +269,7 @@
       "kickoff": "2026-12-02T21:30:00-03:00",
       "kickoffMs": 1796257800000,
       "time": "21:30",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SporTV.br",
         "SporTV2.br",
@@ -290,7 +290,7 @@
       "kickoff": "2026-12-02T21:30:00-03:00",
       "kickoffMs": 1796257800000,
       "time": "21:30",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SporTV.br",
         "SporTV2.br",
@@ -311,7 +311,7 @@
       "kickoff": "2026-12-02T21:30:00-03:00",
       "kickoffMs": 1796257800000,
       "time": "21:30",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SporTV.br",
         "SporTV2.br",
@@ -332,7 +332,7 @@
       "kickoff": "2026-12-02T21:30:00-03:00",
       "kickoffMs": 1796257800000,
       "time": "21:30",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SporTV.br",
         "SporTV2.br",
@@ -353,7 +353,7 @@
       "kickoff": "2026-12-02T21:30:00-03:00",
       "kickoffMs": 1796257800000,
       "time": "21:30",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SporTV.br",
         "SporTV2.br",
@@ -374,7 +374,7 @@
       "kickoff": "2026-12-02T21:30:00-03:00",
       "kickoffMs": 1796257800000,
       "time": "21:30",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SporTV.br",
         "SporTV2.br",
@@ -395,7 +395,7 @@
       "kickoff": "2026-12-02T21:30:00-03:00",
       "kickoffMs": 1796257800000,
       "time": "21:30",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
