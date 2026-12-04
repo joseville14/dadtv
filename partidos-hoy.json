@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-03T20:07:26-03:00",
+  "builtAt": "2026-12-03T22:07:17-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
@@ -42,7 +42,7 @@
       "kickoff": "2026-12-03T20:00:00-03:00",
       "kickoffMs": 1796338800000,
       "time": "20:00",
-      "status": "in"
+      "status": "post"
     },
     {
       "id": "401892843",
@@ -53,7 +53,7 @@
       "kickoff": "2026-12-03T21:00:00-03:00",
       "kickoffMs": 1796342400000,
       "time": "21:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -72,7 +72,7 @@
       "kickoff": "2026-12-03T21:00:00-03:00",
       "kickoffMs": 1796342400000,
       "time": "21:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -91,7 +91,7 @@
       "kickoff": "2026-12-03T21:00:00-03:00",
       "kickoffMs": 1796342400000,
       "time": "21:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -110,7 +110,7 @@
       "kickoff": "2026-12-03T21:00:00-03:00",
       "kickoffMs": 1796342400000,
       "time": "21:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -129,7 +129,7 @@
       "kickoff": "2026-12-03T21:00:00-03:00",
       "kickoffMs": 1796342400000,
       "time": "21:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -148,7 +148,7 @@
       "kickoff": "2026-12-03T21:30:00-03:00",
       "kickoffMs": 1796344200000,
       "time": "21:30",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -186,7 +186,7 @@
       "kickoff": "2026-12-03T22:00:00-03:00",
       "kickoffMs": 1796346000000,
       "time": "22:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "SportsnetWest.ca",
       "bind": "epg"
     },
@@ -199,7 +199,7 @@
       "kickoff": "2026-12-03T22:00:00-03:00",
       "kickoffMs": 1796346000000,
       "time": "22:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
