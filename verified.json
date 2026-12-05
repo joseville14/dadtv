@@ -605,32 +605,6 @@
   "url": "http://181.115.239.66:8000/play/a06n/index.m3u8"
  },
  {
-  "name": "Canal 30 Loncomilla",
-  "cats": [
-   "chile"
-  ],
-  "country": "cl",
-  "group": "Chile",
-  "logo": "https://i.imgur.com/dgUHqrQ.png",
-  "tvgId": "Canal30Loncomilla.cl",
-  "urls": [
-   "https://v1.tustreaming.cl/canal30loncomilla/index.m3u8"
-  ],
-  "w": 1280,
-  "h": 720,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "unproven",
-  "cdn": "tustreaming.cl",
-  "srcs": [
-   "dearbulut-cl",
-   "herberthe-o_all",
-   "iptvorg-cl",
-   "iptvorg-index"
-  ]
- },
- {
   "name": "Canal 5 Pto. Montt (1) [CL]",
   "cats": [
    "chile"
@@ -1033,32 +1007,6 @@
   ]
  },
  {
-  "name": "El Radar",
-  "cats": [
-   "chile"
-  ],
-  "country": "cl",
-  "group": "Chile",
-  "logo": "https://cdn.m3u.cl/logo/1743_El_Radar.png",
-  "tvgId": "ElRadar.cl",
-  "urls": [
-   "https://video.ipstream.cl:3459/hybrid/play.m3u8"
-  ],
-  "w": 854,
-  "h": 480,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "unproven",
-  "cdn": "ipstream.cl",
-  "srcs": [
-   "dearbulut-cl",
-   "herberthe-o_all",
-   "iptvorg-cl",
-   "iptvorg-index"
-  ]
- },
- {
   "name": "En Linea Maule",
   "cats": [
    "chile"
@@ -1452,32 +1400,6 @@
   ]
  },
  {
-  "name": "Maray TV",
-  "cats": [
-   "chile"
-  ],
-  "country": "cl",
-  "group": "Chile",
-  "logo": "https://i.imgur.com/YinMA8c.png",
-  "tvgId": "MarayTV.cl",
-  "urls": [
-   "https://5eaccbab48461.streamlock.net:1936/8242/ngrp:8242_all/playlist.m3u8"
-  ],
-  "w": 1920,
-  "h": 1080,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "global",
-  "cdn": "streamlock.net",
-  "srcs": [
-   "dearbulut-cl",
-   "herberthe-o_all",
-   "iptvorg-cl",
-   "iptvorg-index"
-  ]
- },
- {
   "name": "Marga Marga TV (1) [CL]",
   "cats": [
    "chile"
@@ -1601,32 +1523,6 @@
   "nstreams": 1,
   "geo": "unproven",
   "cdn": "ipstream.cl",
-  "srcs": [
-   "dearbulut-cl",
-   "herberthe-o_all",
-   "iptvorg-cl",
-   "iptvorg-index"
-  ]
- },
- {
-  "name": "Nada Es Imposible TV",
-  "cats": [
-   "chile"
-  ],
-  "country": "cl",
-  "group": "Chile",
-  "logo": "https://i.imgur.com/cGNgvOD.png",
-  "tvgId": "NadaEsImposibleTV.cl",
-  "urls": [
-   "https://vdochile.com:3194/live/mvqutymylive.m3u8"
-  ],
-  "w": 1280,
-  "h": 720,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "unproven",
-  "cdn": "vdochile.com",
   "srcs": [
    "dearbulut-cl",
    "herberthe-o_all",
@@ -4060,34 +3956,6 @@
   ]
  },
  {
-  "name": "Mercurio Noticias",
-  "cats": [
-   "argentina",
-   "news"
-  ],
-  "country": "ar",
-  "group": "Argentina",
-  "logo": "https://i.imgur.com/sfd87LX.png",
-  "tvgId": "MercurioNoticias.ar",
-  "urls": [
-   "https://videostream.shockmedia.com.ar/hls/mercuriotv/mercuriotv.m3u8"
-  ],
-  "w": 1280,
-  "h": 720,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "unproven",
-  "cdn": "com.ar",
-  "srcs": [
-   "dearbulut-ar",
-   "herberthe-o_all",
-   "iptvorg-ar",
-   "iptvorg-index",
-   "iptvorg-news"
-  ]
- },
- {
   "name": "Metro TV",
   "cats": [
    "argentina"
@@ -4383,22 +4251,24 @@
   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png",
   "tvgId": "Telefe.ar",
   "urls": [
+   "https://cdnbarinas.tvzamora.com/telefe/index.m3u8",
    "http://181.224.255.210:8001/play/a0q5/index.m3u8",
+   "http://45.5.117.57:8200/play/a0hp/index.m3u8",
    "http://181.78.197.59:8000/play/a070/index.m3u8",
    "http://192.168.100.53:8178/telefe-noticias.m3u8"
   ],
-  "w": 1280,
-  "h": 1080,
+  "w": 720,
+  "h": 720,
   "vcodec": "h264",
   "acodec": "aac",
-  "nstreams": 2,
+  "nstreams": 5,
   "geo": "likely",
   "cdn": "45.134.141.161",
   "srcs": [
    "dearbulut-ar",
    "musthave"
   ],
-  "url": "http://181.224.255.210:8001/play/a0q5/index.m3u8"
+  "url": "https://cdnbarinas.tvzamora.com/telefe/index.m3u8"
  },
  {
   "name": "Telemax",
@@ -4918,11 +4788,11 @@
   "logo": "https://upload.wikimedia.org/wikipedia/commons/5/54/TyC_Sports_logo.svg",
   "tvgId": "TyCSports.ar",
   "urls": [
-   "https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8",
    "http://181.115.239.66:8000/play/a011/index.m3u8",
+   "http://38.3.176.165:15002/play/a1a0/index.m3u8",
    "http://m3u.tvcluboficial.com/free/ReachBot/Kip/1143.m3u8"
   ],
-  "w": 1920,
+  "w": 1280,
   "h": 1080,
   "vcodec": "h264",
   "acodec": "aac",
@@ -4931,7 +4801,8 @@
   "cdn": "vodgc.net",
   "srcs": [
    "musthave"
-  ]
+  ],
+  "url": "http://181.115.239.66:8000/play/a011/index.m3u8"
  },
  {
   "name": "Cronica TV",

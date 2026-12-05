@@ -73,6 +73,7 @@
       "tvgId": "LaRed.cl",
       "urls": [
         "http://181.78.88.113:9800/play/a09n/index.m3u8",
+        "http://45.186.254.75:8000/play/a055/index.m3u8",
         "http://200.59.191.177:8000/play/a0o4/index.m3u8"
       ],
       "group": "Chile",
@@ -115,7 +116,9 @@
     {
       "name": "TNT Sports Chile",
       "tvgId": "TNTSports.cl",
-      "urls": [],
+      "urls": [
+        "http://45.186.254.75:8000/play/a041/index.m3u8"
+      ],
       "group": "Chile",
       "country": "cl",
       "isSport": true,
@@ -128,8 +131,7 @@
         "http://201.240.104.137:8000/play/espnpre/index.m3u8",
         "http://181.78.88.113:9800/play/a0bg/index.m3u8",
         "http://177.53.152.117:8000/play/a016/index.m3u8",
-        "http://38.224.231.176:8000/play/a03a/index.m3u8",
-        "http://186.148.163.17:8000/play/a0ay/index.m3u8"
+        "http://38.224.231.176:8000/play/a03a/index.m3u8"
       ],
       "group": "Chile",
       "country": "cl",
@@ -244,7 +246,9 @@
       "name": "Telefe",
       "tvgId": "Telefe.ar",
       "urls": [
+        "https://cdnbarinas.tvzamora.com/telefe/index.m3u8",
         "http://181.224.255.210:8001/play/a0q5/index.m3u8",
+        "http://45.5.117.57:8200/play/a0hp/index.m3u8",
         "http://181.78.197.59:8000/play/a070/index.m3u8",
         "http://192.168.100.53:8178/telefe-noticias.m3u8"
       ],
@@ -298,7 +302,8 @@
         "http://38.210.3.64:8090/play/a0ke/index.m3u8",
         "http://205.235.6.29:8000/play/a0wl/index.m3u8",
         "http://181.78.197.59:8000/play/a09l/index.m3u8",
-        "http://200.59.191.177:8000/play/a0ko/index.m3u8"
+        "http://200.59.191.177:8000/play/a0ko/index.m3u8",
+        "http://45.186.254.75:8000/play/a0a7/index.m3u8"
       ],
       "group": "Argentina",
       "country": "ar",
@@ -433,8 +438,8 @@
       "name": "TyC Sports",
       "tvgId": "TyCSports.ar",
       "urls": [
-        "https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8",
         "http://181.115.239.66:8000/play/a011/index.m3u8",
+        "http://38.3.176.165:15002/play/a1a0/index.m3u8",
         "http://m3u.tvcluboficial.com/free/ReachBot/Kip/1143.m3u8"
       ],
       "group": "Argentina",
@@ -486,7 +491,8 @@
       "name": "Vía X",
       "tvgId": "ViaX.cl",
       "urls": [
-        "http://186.148.196.250:81/play/a0lr/index.m3u8"
+        "http://186.148.196.250:81/play/a0lr/index.m3u8",
+        "http://45.186.254.75:8000/play/a0cs/index.m3u8"
       ],
       "group": "Chile",
       "country": "cl",
@@ -667,8 +673,8 @@
       "name": "Liga 1 Max",
       "tvgId": "L1Max.pe",
       "urls": [
-        "https://cablered.iptvperu.tv:1936/cablered/liga1max.stream/playlist.m3u8",
         "http://190.93.224.42/LIGA-1-MAX/index.m3u8",
+        "http://45.186.254.75:8000/play/a0ec/index.m3u8",
         "http://190.60.59.60:8000/play/a0sv/index.m3u8",
         "http://38.224.48.4:8000/play/a0x2/index.m3u8"
       ],
@@ -1452,6 +1458,7 @@
       "name": "HBO Signature",
       "tvgId": "HBOSignature.cl",
       "urls": [
+        "https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8",
         "http://190.108.83.69:8000/play/a01g/index.m3u8",
         "http://177.53.152.117:8000/play/a06a/index.m3u8",
         "http://190.60.59.60:8000/play/a0pd/index.m3u8"
@@ -1476,6 +1483,7 @@
       "name": "Cinemax",
       "tvgId": "Cinemax.cl",
       "urls": [
+        "https://cdnbarinas.tvzamora.com/cinemax/index.m3u8",
         "http://38.3.176.165:15002/play/a15x/index.m3u8",
         "http://181.119.177.253:8000/play/a0ei/index.m3u8",
         "http://190.108.83.69:8000/play/a06s/index.m3u8",
@@ -1535,8 +1543,7 @@
       "name": "NHL Network",
       "tvgId": "NHLNetwork.us",
       "urls": [
-        "https://nhl-firetv.amagi.tv/playlist.m3u8",
-        "https://aegis-cloudfront-1.tubi.video/1f4cbb33-cb23-40ab-b54b-2965cc551b32/playlist.m3u8"
+        "https://nhl-firetv.amagi.tv/playlist.m3u8"
       ],
       "group": "NHL",
       "country": "us",
@@ -1619,7 +1626,6 @@
       "name": "Band Sports",
       "tvgId": "BandSports.br",
       "urls": [
-        "http://170.83.16.50/BAND_SPORTS/index.m3u8",
         "http://131.196.103.111:8089/BANDSPORTS/index.m3u8"
       ],
       "group": "Brasil",
