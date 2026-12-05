@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-05T08:05:36-03:00",
+  "builtAt": "2026-12-05T10:06:19-03:00",
   "leagues": {
     "chi.1": "ok 4",
     "arg.1": "ok 0",
@@ -29,7 +29,7 @@
       "kickoff": "2026-12-05T09:30:00-03:00",
       "kickoffMs": 1796473800000,
       "time": "09:30",
-      "status": "pre",
+      "status": "in",
       "tvgId": "SkySportsPremierLeague.uk",
       "bind": "epg"
     },
@@ -42,7 +42,7 @@
       "kickoff": "2026-12-05T10:00:00-03:00",
       "kickoffMs": 1796475600000,
       "time": "10:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPNDeportes.us",
       "bind": "epg"
     },
