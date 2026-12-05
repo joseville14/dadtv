@@ -1,7 +1,7 @@
 {
   "date": "2026-12-05",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-05T16:06:19-03:00",
+  "builtAt": "2026-12-05T18:07:19-03:00",
   "leagues": {
     "chi.1": "ok 4",
     "arg.1": "ok 0",
@@ -259,7 +259,7 @@
       "kickoff": "2026-12-05T14:30:00-03:00",
       "kickoffMs": 1796491800000,
       "time": "14:30",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPN.br",
       "bind": "epg"
     },
@@ -272,7 +272,7 @@
       "kickoff": "2026-12-05T14:30:00-03:00",
       "kickoffMs": 1796491800000,
       "time": "14:30",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPNDeportes.us",
       "bind": "epg"
     },
@@ -285,7 +285,7 @@
       "kickoff": "2026-12-05T14:30:00-03:00",
       "kickoffMs": 1796491800000,
       "time": "14:30",
-      "status": "in",
+      "status": "post",
       "maybe": [
         "ESPNPremium.cl",
         "ESPN.cl",
@@ -304,7 +304,7 @@
       "kickoff": "2026-12-05T15:00:00-03:00",
       "kickoffMs": 1796493600000,
       "time": "15:00",
-      "status": "in",
+      "status": "post",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -323,7 +323,7 @@
       "kickoff": "2026-12-05T15:00:00-03:00",
       "kickoffMs": 1796493600000,
       "time": "15:00",
-      "status": "in",
+      "status": "post",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -342,7 +342,7 @@
       "kickoff": "2026-12-05T16:00:00-03:00",
       "kickoffMs": 1796497200000,
       "time": "16:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -361,7 +361,7 @@
       "kickoff": "2026-12-05T16:45:00-03:00",
       "kickoffMs": 1796499900000,
       "time": "16:45",
-      "status": "pre",
+      "status": "in",
       "tvgId": "SkySportCalcio.it",
       "bind": "epg"
     },
@@ -374,7 +374,7 @@
       "kickoff": "2026-12-05T17:00:00-03:00",
       "kickoffMs": 1796500800000,
       "time": "17:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SkySportsPremierLeague.uk",
         "ESPN.cl",
@@ -392,7 +392,7 @@
       "kickoff": "2026-12-05T17:00:00-03:00",
       "kickoffMs": 1796500800000,
       "time": "17:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPNDeportes.us",
       "bind": "epg"
     },
@@ -405,7 +405,7 @@
       "kickoff": "2026-12-05T17:00:00-03:00",
       "kickoffMs": 1796500800000,
       "time": "17:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -424,7 +424,7 @@
       "kickoff": "2026-12-05T17:30:00-03:00",
       "kickoffMs": 1796502600000,
       "time": "17:30",
-      "status": "pre",
+      "status": "in",
       "tvgId": "SportsnetWest.ca",
       "bind": "epg"
     },
@@ -437,7 +437,7 @@
       "kickoff": "2026-12-05T18:00:00-03:00",
       "kickoffMs": 1796504400000,
       "time": "18:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "TNTSportsPremium.cl",
         "TNTSports.cl"
@@ -453,7 +453,7 @@
       "kickoff": "2026-12-05T18:00:00-03:00",
       "kickoffMs": 1796504400000,
       "time": "18:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "TNTSportsPremium.cl",
         "TNTSports.cl"
@@ -469,7 +469,7 @@
       "kickoff": "2026-12-05T18:00:00-03:00",
       "kickoffMs": 1796504400000,
       "time": "18:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "TNTSportsPremium.cl",
         "TNTSports.cl"
@@ -485,7 +485,7 @@
       "kickoff": "2026-12-05T18:00:00-03:00",
       "kickoffMs": 1796504400000,
       "time": "18:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "TNTSportsPremium.cl",
         "TNTSports.cl"
