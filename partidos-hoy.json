@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-06T18:06:21-03:00",
+  "builtAt": "2026-12-06T20:07:19-03:00",
   "leagues": {
     "chi.1": "ok 4",
     "arg.1": "ok 2",
@@ -196,7 +196,7 @@
       "kickoff": "2026-12-06T16:45:00-03:00",
       "kickoffMs": 1796586300000,
       "time": "16:45",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPN.br",
       "bind": "epg"
     },
@@ -209,7 +209,7 @@
       "kickoff": "2026-12-06T17:00:00-03:00",
       "kickoffMs": 1796587200000,
       "time": "17:00",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPN5.cl",
       "bind": "epg"
     },
@@ -222,7 +222,7 @@
       "kickoff": "2026-12-06T17:00:00-03:00",
       "kickoffMs": 1796587200000,
       "time": "17:00",
-      "status": "in",
+      "status": "post",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -241,7 +241,7 @@
       "kickoff": "2026-12-06T17:30:00-03:00",
       "kickoffMs": 1796589000000,
       "time": "17:30",
-      "status": "in",
+      "status": "post",
       "tvgId": "FoxDeportes.us",
       "bind": "epg"
     },
@@ -254,7 +254,7 @@
       "kickoff": "2026-12-06T18:00:00-03:00",
       "kickoffMs": 1796590800000,
       "time": "18:00",
-      "status": "in",
+      "status": "post",
       "maybe": [
         "TNTSportsPremium.cl",
         "TNTSports.cl"
@@ -270,7 +270,7 @@
       "kickoff": "2026-12-06T18:00:00-03:00",
       "kickoffMs": 1796590800000,
       "time": "18:00",
-      "status": "in",
+      "status": "post",
       "maybe": [
         "TNTSportsPremium.cl",
         "TNTSports.cl"
@@ -286,7 +286,7 @@
       "kickoff": "2026-12-06T18:00:00-03:00",
       "kickoffMs": 1796590800000,
       "time": "18:00",
-      "status": "in",
+      "status": "post",
       "maybe": [
         "TNTSportsPremium.cl",
         "TNTSports.cl"
@@ -302,7 +302,7 @@
       "kickoff": "2026-12-06T19:00:00-03:00",
       "kickoffMs": 1796594400000,
       "time": "19:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "TyCSports.ar",
       "bind": "epg"
     },
@@ -315,7 +315,7 @@
       "kickoff": "2026-12-06T19:00:00-03:00",
       "kickoffMs": 1796594400000,
       "time": "19:00",
-      "status": "pre"
+      "status": "in"
     },
     {
       "id": "401892872",
@@ -326,7 +326,7 @@
       "kickoff": "2026-12-06T19:00:00-03:00",
       "kickoffMs": 1796594400000,
       "time": "19:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
