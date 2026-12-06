@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-06T10:06:17-03:00",
+  "builtAt": "2026-12-06T12:06:19-03:00",
   "leagues": {
     "chi.1": "ok 4",
     "arg.1": "ok 2",
@@ -29,7 +29,7 @@
       "kickoff": "2026-12-06T08:30:00-03:00",
       "kickoffMs": 1796556600000,
       "time": "08:30",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPN.br",
       "bind": "epg"
     },
@@ -42,7 +42,7 @@
       "kickoff": "2026-12-06T10:00:00-03:00",
       "kickoffMs": 1796562000000,
       "time": "10:00",
-      "status": "in",
+      "status": "post",
       "tvgId": "DSports.us",
       "bind": "epg"
     },
@@ -55,7 +55,7 @@
       "kickoff": "2026-12-06T11:00:00-03:00",
       "kickoffMs": 1796565600000,
       "time": "11:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "SkySportsPremierLeague.uk",
       "bind": "epg"
     },
@@ -68,7 +68,7 @@
       "kickoff": "2026-12-06T11:00:00-03:00",
       "kickoffMs": 1796565600000,
       "time": "11:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "SkySportsPremierLeague.uk",
       "bind": "epg"
     },
@@ -81,7 +81,7 @@
       "kickoff": "2026-12-06T11:00:00-03:00",
       "kickoffMs": 1796565600000,
       "time": "11:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPN4.br",
       "bind": "epg"
     },
@@ -94,7 +94,7 @@
       "kickoff": "2026-12-06T11:30:00-03:00",
       "kickoffMs": 1796567400000,
       "time": "11:30",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPNPremium.cl",
       "bind": "epg"
     },
@@ -107,7 +107,7 @@
       "kickoff": "2026-12-06T12:00:00-03:00",
       "kickoffMs": 1796569200000,
       "time": "12:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "AmericaTelevision.pe",
       "bind": "epg"
     },
