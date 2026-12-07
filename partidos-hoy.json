@@ -1,7 +1,7 @@
 {
   "date": "2026-12-06",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-06T20:07:19-03:00",
+  "builtAt": "2026-12-06T22:06:18-03:00",
   "leagues": {
     "chi.1": "ok 4",
     "arg.1": "ok 2",
@@ -302,7 +302,7 @@
       "kickoff": "2026-12-06T19:00:00-03:00",
       "kickoffMs": 1796594400000,
       "time": "19:00",
-      "status": "in",
+      "status": "post",
       "tvgId": "TyCSports.ar",
       "bind": "epg"
     },
@@ -315,7 +315,7 @@
       "kickoff": "2026-12-06T19:00:00-03:00",
       "kickoffMs": 1796594400000,
       "time": "19:00",
-      "status": "in"
+      "status": "post"
     },
     {
       "id": "401892872",
@@ -326,7 +326,7 @@
       "kickoff": "2026-12-06T19:00:00-03:00",
       "kickoffMs": 1796594400000,
       "time": "19:00",
-      "status": "in",
+      "status": "post",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -345,7 +345,7 @@
       "kickoff": "2026-12-06T20:30:00-03:00",
       "kickoffMs": 1796599800000,
       "time": "20:30",
-      "status": "pre"
+      "status": "in"
     },
     {
       "id": "401892873",
@@ -356,7 +356,7 @@
       "kickoff": "2026-12-06T21:00:00-03:00",
       "kickoffMs": 1796601600000,
       "time": "21:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -375,7 +375,7 @@
       "kickoff": "2026-12-06T21:00:00-03:00",
       "kickoffMs": 1796601600000,
       "time": "21:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -394,7 +394,7 @@
       "kickoff": "2026-12-06T22:00:00-03:00",
       "kickoffMs": 1796605200000,
       "time": "22:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "TyCSports.ar",
       "bind": "epg"
     },
@@ -407,7 +407,7 @@
       "kickoff": "2026-12-06T22:00:00-03:00",
       "kickoffMs": 1796605200000,
       "time": "22:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
