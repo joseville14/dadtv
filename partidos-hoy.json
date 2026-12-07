@@ -1,7 +1,7 @@
 {
   "date": "2026-12-07",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-07T14:06:18-03:00",
+  "builtAt": "2026-12-07T16:06:22-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
@@ -29,7 +29,7 @@
       "kickoff": "2026-12-07T14:30:00-03:00",
       "kickoffMs": 1796664600000,
       "time": "14:30",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SkySportCalcio.it",
         "DAZN1.it"
@@ -45,7 +45,7 @@
       "kickoff": "2026-12-07T15:00:00-03:00",
       "kickoffMs": 1796666400000,
       "time": "15:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPN2.br",
       "bind": "epg"
     },
