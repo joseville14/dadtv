@@ -1,7 +1,7 @@
 {
   "date": "2026-12-08",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-08T06:06:24-03:00",
+  "builtAt": "2026-12-08T08:06:16-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
@@ -43,7 +43,7 @@
       "kickoffMs": 1796751900000,
       "time": "14:45",
       "status": "pre",
-      "tvgId": "SkySportCalcio.it",
+      "tvgId": "ESPN5.cl",
       "bind": "epg"
     },
     {
