@@ -1,7 +1,7 @@
 {
   "date": "2026-12-09",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-09T16:06:19-03:00",
+  "builtAt": "2026-12-09T18:06:26-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
@@ -29,7 +29,7 @@
       "kickoff": "2026-12-09T14:45:00-03:00",
       "kickoffMs": 1796838300000,
       "time": "14:45",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPN7.ar",
       "bind": "epg"
     },
@@ -42,7 +42,7 @@
       "kickoff": "2026-12-09T14:45:00-03:00",
       "kickoffMs": 1796838300000,
       "time": "14:45",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPNPremium.cl",
       "bind": "epg"
     },
@@ -55,7 +55,7 @@
       "kickoff": "2026-12-09T16:00:00-03:00",
       "kickoffMs": 1796842800000,
       "time": "16:00",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPNDeportes.us",
       "bind": "epg"
     },
@@ -68,7 +68,7 @@
       "kickoff": "2026-12-09T17:00:00-03:00",
       "kickoffMs": 1796846400000,
       "time": "17:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPN7.ar",
       "bind": "epg"
     },
@@ -81,7 +81,7 @@
       "kickoff": "2026-12-09T17:00:00-03:00",
       "kickoffMs": 1796846400000,
       "time": "17:00",
-      "status": "pre"
+      "status": "in"
     },
     {
       "id": "401915281",
@@ -92,7 +92,7 @@
       "kickoff": "2026-12-09T17:00:00-03:00",
       "kickoffMs": 1796846400000,
       "time": "17:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPN7.ar",
       "bind": "epg"
     },
@@ -105,7 +105,7 @@
       "kickoff": "2026-12-09T17:00:00-03:00",
       "kickoffMs": 1796846400000,
       "time": "17:00",
-      "status": "pre"
+      "status": "in"
     },
     {
       "id": "401915369",
@@ -116,7 +116,7 @@
       "kickoff": "2026-12-09T17:00:00-03:00",
       "kickoffMs": 1796846400000,
       "time": "17:00",
-      "status": "pre"
+      "status": "in"
     },
     {
       "id": "401915366",
@@ -127,7 +127,7 @@
       "kickoff": "2026-12-09T17:00:00-03:00",
       "kickoffMs": 1796846400000,
       "time": "17:00",
-      "status": "pre"
+      "status": "in"
     },
     {
       "id": "401915365",
@@ -138,7 +138,7 @@
       "kickoff": "2026-12-09T17:00:00-03:00",
       "kickoffMs": 1796846400000,
       "time": "17:00",
-      "status": "pre"
+      "status": "in"
     },
     {
       "id": "401892891",
