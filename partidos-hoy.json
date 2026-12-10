@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-10T16:06:18-03:00",
+  "builtAt": "2026-12-10T18:06:19-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
@@ -29,7 +29,7 @@
       "kickoff": "2026-12-10T14:45:00-03:00",
       "kickoffMs": 1796924700000,
       "time": "14:45",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPN7.ar",
       "bind": "epg"
     },
@@ -42,7 +42,7 @@
       "kickoff": "2026-12-10T14:45:00-03:00",
       "kickoffMs": 1796924700000,
       "time": "14:45",
-      "status": "in"
+      "status": "post"
     },
     {
       "id": "401915494",
@@ -53,7 +53,7 @@
       "kickoff": "2026-12-10T14:45:00-03:00",
       "kickoffMs": 1796924700000,
       "time": "14:45",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPN7.ar",
       "bind": "epg"
     },
@@ -66,7 +66,7 @@
       "kickoff": "2026-12-10T14:45:00-03:00",
       "kickoffMs": 1796924700000,
       "time": "14:45",
-      "status": "in",
+      "status": "post",
       "tvgId": "SkySportCalcio.it",
       "bind": "epg"
     },
@@ -79,7 +79,7 @@
       "kickoff": "2026-12-10T14:45:00-03:00",
       "kickoffMs": 1796924700000,
       "time": "14:45",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPN5.cl",
       "bind": "epg"
     },
@@ -92,7 +92,7 @@
       "kickoff": "2026-12-10T14:45:00-03:00",
       "kickoffMs": 1796924700000,
       "time": "14:45",
-      "status": "in"
+      "status": "post"
     },
     {
       "id": "401915487",
@@ -103,7 +103,7 @@
       "kickoff": "2026-12-10T14:45:00-03:00",
       "kickoffMs": 1796924700000,
       "time": "14:45",
-      "status": "in"
+      "status": "post"
     },
     {
       "id": "401915498",
@@ -114,7 +114,7 @@
       "kickoff": "2026-12-10T14:45:00-03:00",
       "kickoffMs": 1796924700000,
       "time": "14:45",
-      "status": "in"
+      "status": "post"
     },
     {
       "id": "401915497",
@@ -125,7 +125,7 @@
       "kickoff": "2026-12-10T14:45:00-03:00",
       "kickoffMs": 1796924700000,
       "time": "14:45",
-      "status": "in"
+      "status": "post"
     },
     {
       "id": "401915493",
@@ -136,7 +136,7 @@
       "kickoff": "2026-12-10T17:00:00-03:00",
       "kickoffMs": 1796932800000,
       "time": "17:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPN7.ar",
       "bind": "epg"
     },
@@ -149,7 +149,7 @@
       "kickoff": "2026-12-10T17:00:00-03:00",
       "kickoffMs": 1796932800000,
       "time": "17:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPN7.ar",
       "bind": "epg"
     },
@@ -162,7 +162,7 @@
       "kickoff": "2026-12-10T17:00:00-03:00",
       "kickoffMs": 1796932800000,
       "time": "17:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "SkySportCalcio.it",
       "bind": "epg"
     },
@@ -175,7 +175,7 @@
       "kickoff": "2026-12-10T17:00:00-03:00",
       "kickoffMs": 1796932800000,
       "time": "17:00",
-      "status": "pre"
+      "status": "in"
     },
     {
       "id": "401915486",
@@ -186,7 +186,7 @@
       "kickoff": "2026-12-10T17:00:00-03:00",
       "kickoffMs": 1796932800000,
       "time": "17:00",
-      "status": "pre"
+      "status": "in"
     },
     {
       "id": "401915510",
@@ -197,7 +197,7 @@
       "kickoff": "2026-12-10T17:00:00-03:00",
       "kickoffMs": 1796932800000,
       "time": "17:00",
-      "status": "pre"
+      "status": "in"
     },
     {
       "id": "401915485",
@@ -208,7 +208,7 @@
       "kickoff": "2026-12-10T17:00:00-03:00",
       "kickoffMs": 1796932800000,
       "time": "17:00",
-      "status": "pre"
+      "status": "in"
     },
     {
       "id": "401915489",
@@ -219,7 +219,7 @@
       "kickoff": "2026-12-10T17:00:00-03:00",
       "kickoffMs": 1796932800000,
       "time": "17:00",
-      "status": "pre"
+      "status": "in"
     },
     {
       "id": "401915490",
@@ -230,7 +230,7 @@
       "kickoff": "2026-12-10T17:00:00-03:00",
       "kickoffMs": 1796932800000,
       "time": "17:00",
-      "status": "pre"
+      "status": "in"
     },
     {
       "id": "401892894",
