@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-10T20:06:18-03:00",
+  "builtAt": "2026-12-10T22:06:19-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
@@ -241,7 +241,7 @@
       "kickoff": "2026-12-10T21:00:00-03:00",
       "kickoffMs": 1796947200000,
       "time": "21:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -260,7 +260,7 @@
       "kickoff": "2026-12-10T21:00:00-03:00",
       "kickoffMs": 1796947200000,
       "time": "21:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -279,7 +279,7 @@
       "kickoff": "2026-12-10T21:00:00-03:00",
       "kickoffMs": 1796947200000,
       "time": "21:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -298,7 +298,7 @@
       "kickoff": "2026-12-10T21:00:00-03:00",
       "kickoffMs": 1796947200000,
       "time": "21:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -317,7 +317,7 @@
       "kickoff": "2026-12-10T21:00:00-03:00",
       "kickoffMs": 1796947200000,
       "time": "21:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -336,7 +336,7 @@
       "kickoff": "2026-12-10T21:00:00-03:00",
       "kickoffMs": 1796947200000,
       "time": "21:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "SportsnetWest.ca",
       "bind": "epg"
     },
@@ -349,7 +349,7 @@
       "kickoff": "2026-12-10T21:00:00-03:00",
       "kickoffMs": 1796947200000,
       "time": "21:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -368,7 +368,7 @@
       "kickoff": "2026-12-10T21:00:00-03:00",
       "kickoffMs": 1796947200000,
       "time": "21:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
