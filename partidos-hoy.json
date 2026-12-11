@@ -1,7 +1,7 @@
 {
   "date": "2026-12-11",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-11T02:06:15-03:00",
+  "builtAt": "2026-12-11T04:06:28-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
@@ -43,11 +43,8 @@
       "kickoffMs": 1797018300000,
       "time": "16:45",
       "status": "pre",
-      "maybe": [
-        "SkySportCalcio.it",
-        "DAZN1.it"
-      ],
-      "bind": "guess"
+      "tvgId": "ESPN4.br",
+      "bind": "epg"
     },
     {
       "id": "401882773",
