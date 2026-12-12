@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-12T06:05:55-03:00",
+  "builtAt": "2026-12-12T08:06:41-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 1",
@@ -43,7 +43,7 @@
       "kickoffMs": 1797084000000,
       "time": "11:00",
       "status": "pre",
-      "tvgId": "ESPN2.br",
+      "tvgId": "ESPN7.ar",
       "bind": "epg"
     },
     {
@@ -56,14 +56,8 @@
       "kickoffMs": 1797085800000,
       "time": "11:30",
       "status": "pre",
-      "maybe": [
-        "ESPNPremium.cl",
-        "ESPN.cl",
-        "ESPN2.cl",
-        "ESPN.ar",
-        "ESPN2.ar"
-      ],
-      "bind": "guess"
+      "tvgId": "ESPNPremium.cl",
+      "bind": "epg"
     },
     {
       "id": "401884703",
@@ -293,7 +287,7 @@
       "kickoffMs": 1797105600000,
       "time": "17:00",
       "status": "pre",
-      "tvgId": "ESPNDeportes.us",
+      "tvgId": "ESPN5.cl",
       "bind": "epg"
     },
     {
@@ -344,7 +338,7 @@
       "kickoffMs": 1797112800000,
       "time": "19:00",
       "status": "pre",
-      "tvgId": "FoxDeportes.us",
+      "tvgId": "TyCSports.ar",
       "bind": "epg"
     },
     {
