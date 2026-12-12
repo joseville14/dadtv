@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-12T18:06:19-03:00",
+  "builtAt": "2026-12-12T20:07:32-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 1",
@@ -30,8 +30,11 @@
       "kickoffMs": 1797080400000,
       "time": "10:00",
       "status": "post",
-      "tvgId": "ESPNDeportes.us",
-      "bind": "epg"
+      "maybe": [
+        "DAZNLaLiga.es",
+        "GolPlay.es"
+      ],
+      "bind": "guess"
     },
     {
       "id": "401874820",
@@ -273,7 +276,7 @@
       "kickoff": "2026-12-12T16:45:00-03:00",
       "kickoffMs": 1797104700000,
       "time": "16:45",
-      "status": "in",
+      "status": "post",
       "tvgId": "SkySportCalcio.it",
       "bind": "epg"
     },
@@ -286,7 +289,7 @@
       "kickoff": "2026-12-12T17:00:00-03:00",
       "kickoffMs": 1797105600000,
       "time": "17:00",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPN5.cl",
       "bind": "epg"
     },
@@ -337,7 +340,7 @@
       "kickoff": "2026-12-12T19:00:00-03:00",
       "kickoffMs": 1797112800000,
       "time": "19:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "TyCSports.ar",
       "bind": "epg"
     },
