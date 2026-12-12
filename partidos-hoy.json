@@ -1,7 +1,7 @@
 {
   "date": "2026-12-12",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-12T10:07:18-03:00",
+  "builtAt": "2026-12-12T12:06:20-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 1",
@@ -29,7 +29,7 @@
       "kickoff": "2026-12-12T10:00:00-03:00",
       "kickoffMs": 1797080400000,
       "time": "10:00",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPNDeportes.us",
       "bind": "epg"
     },
@@ -42,7 +42,7 @@
       "kickoff": "2026-12-12T11:00:00-03:00",
       "kickoffMs": 1797084000000,
       "time": "11:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPN7.ar",
       "bind": "epg"
     },
@@ -55,7 +55,7 @@
       "kickoff": "2026-12-12T11:30:00-03:00",
       "kickoffMs": 1797085800000,
       "time": "11:30",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPNPremium.cl",
       "bind": "epg"
     },
@@ -68,7 +68,7 @@
       "kickoff": "2026-12-12T11:30:00-03:00",
       "kickoffMs": 1797085800000,
       "time": "11:30",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "ESPNPremium.cl",
         "ESPN.cl",
@@ -87,7 +87,7 @@
       "kickoff": "2026-12-12T11:30:00-03:00",
       "kickoffMs": 1797085800000,
       "time": "11:30",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "ESPNPremium.cl",
         "ESPN.cl",
@@ -106,7 +106,7 @@
       "kickoff": "2026-12-12T11:30:00-03:00",
       "kickoffMs": 1797085800000,
       "time": "11:30",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "ESPNPremium.cl",
         "ESPN.cl",
@@ -125,7 +125,7 @@
       "kickoff": "2026-12-12T12:00:00-03:00",
       "kickoffMs": 1797087600000,
       "time": "12:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "SkySportsPremierLeague.uk",
       "bind": "epg"
     },
@@ -138,7 +138,7 @@
       "kickoff": "2026-12-12T12:00:00-03:00",
       "kickoffMs": 1797087600000,
       "time": "12:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "SkySportsPremierLeague.uk",
       "bind": "epg"
     },
@@ -151,7 +151,7 @@
       "kickoff": "2026-12-12T12:00:00-03:00",
       "kickoffMs": 1797087600000,
       "time": "12:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "SkySportsPremierLeague.uk",
       "bind": "epg"
     },
