@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-13T14:06:19-03:00",
+  "builtAt": "2026-12-13T16:06:18-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
@@ -129,7 +129,7 @@
       "kickoff": "2026-12-13T12:15:00-03:00",
       "kickoffMs": 1797174900000,
       "time": "12:15",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPNDeportes.us",
       "bind": "epg"
     },
@@ -142,7 +142,7 @@
       "kickoff": "2026-12-13T13:30:00-03:00",
       "kickoffMs": 1797179400000,
       "time": "13:30",
-      "status": "in",
+      "status": "post",
       "tvgId": "SkySportsPremierLeague.uk",
       "bind": "epg"
     },
@@ -155,7 +155,7 @@
       "kickoff": "2026-12-13T13:30:00-03:00",
       "kickoffMs": 1797179400000,
       "time": "13:30",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPNPremium.cl",
       "bind": "epg"
     },
@@ -168,7 +168,7 @@
       "kickoff": "2026-12-13T14:00:00-03:00",
       "kickoffMs": 1797181200000,
       "time": "14:00",
-      "status": "in",
+      "status": "post",
       "tvgId": "SkySportCalcio.it",
       "bind": "epg"
     },
@@ -181,7 +181,7 @@
       "kickoff": "2026-12-13T14:30:00-03:00",
       "kickoffMs": 1797183000000,
       "time": "14:30",
-      "status": "pre",
+      "status": "in",
       "tvgId": "DIRECTVSports2.cl",
       "bind": "epg"
     },
@@ -194,7 +194,7 @@
       "kickoff": "2026-12-13T15:00:00-03:00",
       "kickoffMs": 1797184800000,
       "time": "15:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -213,7 +213,7 @@
       "kickoff": "2026-12-13T15:30:00-03:00",
       "kickoffMs": 1797186600000,
       "time": "15:30",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "ESPNPremium.cl",
         "ESPN.cl",
@@ -232,7 +232,7 @@
       "kickoff": "2026-12-13T16:00:00-03:00",
       "kickoffMs": 1797188400000,
       "time": "16:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SkySportsPremierLeague.uk",
         "ESPN.cl",

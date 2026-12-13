@@ -206,10 +206,10 @@
       "name": "DSports",
       "tvgId": "DSports.us",
       "urls": [
-        "http://201.240.104.137:8000/play/a0h7/index.m3u8",
-        "http://186.148.196.250:81/play/a0o4/index.m3u8",
         "http://45.186.254.75:8000/play/a0en/index.m3u8",
-        "http://181.224.255.210:8001/play/a0s8/index.m3u8"
+        "http://186.148.196.250:81/play/a0o4/index.m3u8",
+        "http://181.224.255.210:8001/play/a0s8/index.m3u8",
+        "http://201.240.104.137:8000/play/a0h7/index.m3u8"
       ],
       "group": "Chile",
       "country": "cl",
@@ -413,8 +413,8 @@
       "name": "Fox Sports",
       "tvgId": "FoxSports.ar",
       "urls": [
-        "http://38.3.176.165:15002/play/a19h/index.m3u8",
         "http://177.53.153.207:8000/play/a008/index.m3u8",
+        "http://38.3.176.165:15002/play/a19h/index.m3u8",
         "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8"
       ],
       "group": "Argentina",
@@ -1052,7 +1052,10 @@
     {
       "name": "CBC",
       "tvgId": "CBLTDT.ca",
-      "urls": [],
+      "urls": [
+        "http://jackofclubs.vip/live/Life12345/Life12345/181844.m3u8",
+        "http://vividmedia.xyz/live/Chris1234/Chris1234/960131.m3u8"
+      ],
       "group": "Canadá",
       "country": "ca",
       "logo": ""
@@ -1261,7 +1264,11 @@
     {
       "name": "Sportsnet West",
       "tvgId": "SportsnetWest.ca",
-      "urls": [],
+      "urls": [
+        "http://jackofclubs.vip/live/Life12345/Life12345/228647.m3u8",
+        "http://jackofclubs.vip/live/Life12345/Life12345/228645.m3u8",
+        "http://jackofclubs.vip/live/Life12345/Life12345/228636.m3u8"
+      ],
       "group": "Canadá",
       "country": "ca",
       "isSport": true,
@@ -1270,7 +1277,12 @@
     {
       "name": "Sportsnet",
       "tvgId": "Sportsnet.ca",
-      "urls": [],
+      "urls": [
+        "http://jackofclubs.vip/live/Life12345/Life12345/182079.m3u8",
+        "http://jackofclubs.vip/live/Life12345/Life12345/182077.m3u8",
+        "http://jackofclubs.vip/live/Life12345/Life12345/228641.m3u8",
+        "http://vividmedia.xyz/live/Chris1234/Chris1234/35438.m3u8"
+      ],
       "group": "Canadá",
       "country": "ca",
       "isSport": true,
@@ -1279,7 +1291,9 @@
     {
       "name": "Sportsnet One",
       "tvgId": "SportsnetOne.ca",
-      "urls": [],
+      "urls": [
+        "http://jackofclubs.vip/live/Life12345/Life12345/182078.m3u8"
+      ],
       "group": "Canadá",
       "country": "ca",
       "isSport": true,
@@ -1288,7 +1302,9 @@
     {
       "name": "Sportsnet 360",
       "tvgId": "Sportsnet360.ca",
-      "urls": [],
+      "urls": [
+        "http://jackofclubs.vip/live/Life12345/Life12345/182076.m3u8"
+      ],
       "group": "Canadá",
       "country": "ca",
       "isSport": true,
@@ -1543,7 +1559,9 @@
       "name": "NHL Network",
       "tvgId": "NHLNetwork.us",
       "urls": [
-        "https://nhl-firetv.amagi.tv/playlist.m3u8"
+        "https://nhl-firetv.amagi.tv/playlist.m3u8",
+        "http://jackofclubs.vip/live/Life12345/Life12345/220464.m3u8",
+        "http://vividmedia.xyz/live/Chris1234/Chris1234/15087.m3u8"
       ],
       "group": "NHL",
       "country": "us",
