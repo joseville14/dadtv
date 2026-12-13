@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-13T08:05:55-03:00",
+  "builtAt": "2026-12-13T10:07:31-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
@@ -29,7 +29,7 @@
       "kickoff": "2026-12-13T08:30:00-03:00",
       "kickoffMs": 1797161400000,
       "time": "08:30",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPN.br",
       "bind": "epg"
     },
@@ -42,8 +42,8 @@
       "kickoff": "2026-12-13T10:00:00-03:00",
       "kickoffMs": 1797166800000,
       "time": "10:00",
-      "status": "pre",
-      "tvgId": "DIRECTVSports2.cl",
+      "status": "in",
+      "tvgId": "DSports.us",
       "bind": "epg"
     },
     {
