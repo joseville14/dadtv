@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-16T22:06:16-03:00",
+  "builtAt": "2026-12-17T00:06:14-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
@@ -17,37 +17,107 @@
     "usa.1": "ok 0",
     "uru.1": "ok 0",
     "bra.1": "ok 0",
-    "nhl": "ok 4"
+    "nhl": "ok 8"
   },
   "matches": [
     {
-      "id": "401892942",
+      "id": "401892946",
       "slug": "nhl",
       "league": "NHL",
-      "home": "Philadelphia Flyers",
-      "away": "New York Rangers",
-      "kickoff": "2026-12-16T21:30:00-03:00",
-      "kickoffMs": 1797467400000,
+      "home": "Boston Bruins",
+      "away": "St. Louis Blues",
+      "kickoff": "2026-12-17T21:00:00-03:00",
+      "kickoffMs": 1797552000000,
+      "time": "21:00",
+      "status": "pre",
+      "maybe": [
+        "SportsnetWest.ca",
+        "Sportsnet.ca",
+        "SportsnetOne.ca",
+        "Sportsnet360.ca",
+        "CBLTDT.ca"
+      ],
+      "bind": "guess"
+    },
+    {
+      "id": "401892947",
+      "slug": "nhl",
+      "league": "NHL",
+      "home": "Tampa Bay Lightning",
+      "away": "Calgary Flames",
+      "kickoff": "2026-12-17T21:00:00-03:00",
+      "kickoffMs": 1797552000000,
+      "time": "21:00",
+      "status": "pre",
+      "tvgId": "SportsnetWest.ca",
+      "bind": "epg"
+    },
+    {
+      "id": "401892949",
+      "slug": "nhl",
+      "league": "NHL",
+      "home": "Pittsburgh Penguins",
+      "away": "Los Angeles Kings",
+      "kickoff": "2026-12-17T21:00:00-03:00",
+      "kickoffMs": 1797552000000,
+      "time": "21:00",
+      "status": "pre",
+      "maybe": [
+        "SportsnetWest.ca",
+        "Sportsnet.ca",
+        "SportsnetOne.ca",
+        "Sportsnet360.ca",
+        "CBLTDT.ca"
+      ],
+      "bind": "guess"
+    },
+    {
+      "id": "401892950",
+      "slug": "nhl",
+      "league": "NHL",
+      "home": "Washington Capitals",
+      "away": "Detroit Red Wings",
+      "kickoff": "2026-12-17T21:00:00-03:00",
+      "kickoffMs": 1797552000000,
+      "time": "21:00",
+      "status": "pre",
+      "maybe": [
+        "SportsnetWest.ca",
+        "Sportsnet.ca",
+        "SportsnetOne.ca",
+        "Sportsnet360.ca",
+        "CBLTDT.ca"
+      ],
+      "bind": "guess"
+    },
+    {
+      "id": "401892951",
+      "slug": "nhl",
+      "league": "NHL",
+      "home": "Columbus Blue Jackets",
+      "away": "Seattle Kraken",
+      "kickoff": "2026-12-17T21:00:00-03:00",
+      "kickoffMs": 1797552000000,
+      "time": "21:00",
+      "status": "pre",
+      "maybe": [
+        "SportsnetWest.ca",
+        "Sportsnet.ca",
+        "SportsnetOne.ca",
+        "Sportsnet360.ca",
+        "CBLTDT.ca"
+      ],
+      "bind": "guess"
+    },
+    {
+      "id": "401892948",
+      "slug": "nhl",
+      "league": "NHL",
+      "home": "New Jersey Devils",
+      "away": "Toronto Maple Leafs",
+      "kickoff": "2026-12-17T21:30:00-03:00",
+      "kickoffMs": 1797553800000,
       "time": "21:30",
-      "status": "in",
-      "maybe": [
-        "SportsnetWest.ca",
-        "Sportsnet.ca",
-        "SportsnetOne.ca",
-        "Sportsnet360.ca",
-        "CBLTDT.ca"
-      ],
-      "bind": "guess"
-    },
-    {
-      "id": "401892943",
-      "slug": "nhl",
-      "league": "NHL",
-      "home": "Colorado Avalanche",
-      "away": "New York Islanders",
-      "kickoff": "2026-12-16T23:00:00-03:00",
-      "kickoffMs": 1797472800000,
-      "time": "23:00",
       "status": "pre",
       "maybe": [
         "SportsnetWest.ca",
@@ -59,14 +129,14 @@
       "bind": "guess"
     },
     {
-      "id": "401892944",
+      "id": "401892952",
       "slug": "nhl",
       "league": "NHL",
-      "home": "Anaheim Ducks",
-      "away": "Vancouver Canucks",
-      "kickoff": "2026-12-16T23:00:00-03:00",
-      "kickoffMs": 1797472800000,
-      "time": "23:00",
+      "home": "Edmonton Oilers",
+      "away": "Dallas Stars",
+      "kickoff": "2026-12-17T22:00:00-03:00",
+      "kickoffMs": 1797555600000,
+      "time": "22:00",
       "status": "pre",
       "maybe": [
         "SportsnetWest.ca",
@@ -78,14 +148,14 @@
       "bind": "guess"
     },
     {
-      "id": "401892945",
+      "id": "401892953",
       "slug": "nhl",
       "league": "NHL",
-      "home": "Vegas Golden Knights",
-      "away": "San Jose Sharks",
-      "kickoff": "2026-12-17T00:00:00-03:00",
-      "kickoffMs": 1797476400000,
-      "time": "00:00",
+      "home": "Utah Mammoth",
+      "away": "Carolina Hurricanes",
+      "kickoff": "2026-12-17T23:00:00-03:00",
+      "kickoffMs": 1797559200000,
+      "time": "23:00",
       "status": "pre",
       "maybe": [
         "SportsnetWest.ca",
