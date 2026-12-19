@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-19T16:06:17-03:00",
+  "builtAt": "2026-12-19T18:06:18-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
@@ -214,7 +214,7 @@
       "kickoff": "2026-12-19T14:00:00-03:00",
       "kickoffMs": 1797699600000,
       "time": "14:00",
-      "status": "in",
+      "status": "post",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -233,7 +233,7 @@
       "kickoff": "2026-12-19T14:30:00-03:00",
       "kickoffMs": 1797701400000,
       "time": "14:30",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPN.br",
       "bind": "epg"
     },
@@ -246,7 +246,7 @@
       "kickoff": "2026-12-19T14:30:00-03:00",
       "kickoffMs": 1797701400000,
       "time": "14:30",
-      "status": "in",
+      "status": "post",
       "tvgId": "DSports.us",
       "bind": "epg"
     },
@@ -259,7 +259,7 @@
       "kickoff": "2026-12-19T14:30:00-03:00",
       "kickoffMs": 1797701400000,
       "time": "14:30",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPNPremium.cl",
       "bind": "epg"
     },
@@ -272,7 +272,7 @@
       "kickoff": "2026-12-19T15:00:00-03:00",
       "kickoffMs": 1797703200000,
       "time": "15:00",
-      "status": "in",
+      "status": "post",
       "tvgId": "SportsnetWest.ca",
       "bind": "epg"
     },
@@ -285,7 +285,7 @@
       "kickoff": "2026-12-19T16:45:00-03:00",
       "kickoffMs": 1797709500000,
       "time": "16:45",
-      "status": "pre",
+      "status": "in",
       "tvgId": "SkySportCalcio.it",
       "bind": "epg"
     },
@@ -298,7 +298,7 @@
       "kickoff": "2026-12-19T17:00:00-03:00",
       "kickoffMs": 1797710400000,
       "time": "17:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPNDeportes.us",
       "bind": "epg"
     },
@@ -311,7 +311,7 @@
       "kickoff": "2026-12-19T17:30:00-03:00",
       "kickoffMs": 1797712200000,
       "time": "17:30",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
