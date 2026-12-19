@@ -10,11 +10,11 @@
   "tvgId": "TVN.cl",
   "urls": [
    "https://iptv.bitred.cl/tvn/index.m3u8",
-   "http://38.3.176.165:15002/play/a16y/index.m3u8",
+   "http://177.53.152.117:8000/play/a00m/index.m3u8",
+   "http://186.33.57.100:8000/play/a10b/index.m3u8",
    "http://190.61.42.218:9000/play/a090/index.m3u8",
    "http://200.59.191.177:8000/play/a0oc/index.m3u8",
-   "http://190.60.59.60:8000/play/a0t6/index.m3u8",
-   "http://38.226.49.253:8000/play/a06c/index.m3u8"
+   "http://190.60.59.60:8000/play/a0t6/index.m3u8"
   ],
   "w": 1920,
   "h": 1080,
@@ -470,35 +470,6 @@
   ]
  },
  {
-  "name": "Atacama Noticias",
-  "cats": [
-   "chile",
-   "news"
-  ],
-  "country": "cl",
-  "group": "Chile",
-  "logo": "https://graph.facebook.com/tucanalregional/picture?width=800&height=800",
-  "tvgId": "AtacamaNoticias.cl",
-  "urls": [
-   "https://v2.tustreaming.cl/atacamanoticias/index.m3u8"
-  ],
-  "w": 1920,
-  "h": 1080,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "unproven",
-  "cdn": "tustreaming.cl",
-  "srcs": [
-   "dearbulut-cl",
-   "herberthe-o_all",
-   "iptvorg-cl",
-   "iptvorg-index",
-   "iptvorg-news",
-   "jsonteles-cl"
-  ]
- },
- {
   "name": "Bio Bio TV",
   "cats": [
    "chile"
@@ -764,33 +735,6 @@
    "herberthe-o_all",
    "iptvorg-cl",
    "iptvorg-index"
-  ]
- },
- {
-  "name": "ClickTv Chile (Coronel) (1) [CL]",
-  "cats": [
-   "chile"
-  ],
-  "country": "cl",
-  "group": "Chile",
-  "logo": "https://graph.facebook.com/clicktvchile/picture?width=800&height=800",
-  "tvgId": "ClickTVChile.cl",
-  "urls": [
-   "https://v2.tustreaming.cl/clicktv/playlist.m3u8"
-  ],
-  "w": 1280,
-  "h": 720,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "unproven",
-  "cdn": "tustreaming.cl",
-  "srcs": [
-   "dearbulut-cl",
-   "herberthe-o_all",
-   "iptvorg-cl",
-   "iptvorg-index",
-   "jsonteles-cl"
   ]
  },
  {
@@ -1620,8 +1564,7 @@
   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/NTV_Chile_logo.svg/512px-NTV_Chile_logo.svg.png",
   "tvgId": "NTV.cl",
   "urls": [
-   "http://181.78.88.113:9800/play/a0ak/index.m3u8",
-   "http://38.3.176.165:15002/play/a149/index.m3u8"
+   "https://mdstrm.com/live-stream-playlist/5aaabe9e2c56420918184c6d.m3u8"
   ],
   "w": 1920,
   "h": 1080,
@@ -1633,7 +1576,7 @@
   "srcs": [
    "verified-manual"
   ],
-  "url": "http://181.78.88.113:9800/play/a0ak/index.m3u8"
+  "url": "https://mdstrm.com/live-stream-playlist/5aaabe9e2c56420918184c6d.m3u8"
  },
  {
   "name": "Nuevo Tiempo TV",
@@ -1750,7 +1693,7 @@
   "logo": "https://cdn.m3u.cl/logo/231_El_Pinguino_TV.png",
   "tvgId": "ElPinguinoTV.cl",
   "urls": [
-   "https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/pinguinotv/pinguinotv.smil/playlist.m3u8"
+   "https://redirector.dps.live/hls/pinguinotv/playlist.m3u8"
   ],
   "w": 1920,
   "h": 1080,
@@ -1762,7 +1705,8 @@
   "srcs": [
    "iptvorg-cl",
    "verified-manual"
-  ]
+  ],
+  "url": "https://redirector.dps.live/hls/pinguinotv/playlist.m3u8"
  },
  {
   "name": "Preludio TV",
@@ -2997,6 +2941,7 @@
   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Cine.ar_logo.png/512px-Cine.ar_logo.png",
   "tvgId": "CineAR.ar",
   "urls": [
+   "http://200.50.155.180:8010/play/a0h12/index.m3u8",
    "http://181.115.239.66:8000/play/a02x/index.m3u8"
   ],
   "w": 528,
@@ -3008,7 +2953,8 @@
   "cdn": "181.115.239.66",
   "srcs": [
    "verified-manual"
-  ]
+  ],
+  "url": "http://200.50.155.180:8010/play/a0h12/index.m3u8"
  },
  {
   "name": "Canal E",
@@ -3068,32 +3014,6 @@
    "iptvorg-news"
   ],
   "url": "https://canaletaplus.com:3922/live/cosmoslive.m3u8"
- },
- {
-  "name": "NG Federal",
-  "cats": [
-   "argentina"
-  ],
-  "country": "ar",
-  "group": "Argentina",
-  "logo": "https://i.imgur.com/lJCIqYn.png",
-  "tvgId": "NGFederal.ar",
-  "urls": [
-   "https://617c5175c970b.streamlock.net:4444/tvlink/live/playlist.m3u8"
-  ],
-  "w": 1280,
-  "h": 720,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "global",
-  "cdn": "streamlock.net",
-  "srcs": [
-   "dearbulut-ar",
-   "herberthe-o_all",
-   "iptvorg-ar",
-   "iptvorg-index"
-  ]
  },
  {
   "name": "24/7 Canal de Noticias",
@@ -3303,32 +3223,6 @@
   ]
  },
  {
-  "name": "Canal 2 NexTV Rafaela",
-  "cats": [
-   "argentina"
-  ],
-  "country": "ar",
-  "group": "Argentina",
-  "logo": "https://i.imgur.com/hgj3CaR.jpeg",
-  "tvgId": "Canal2NexTVRafaela.ar",
-  "urls": [
-   "https://edge.enhdtv.com/nexthd/index.m3u8"
-  ],
-  "w": 1920,
-  "h": 1080,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "likely",
-  "cdn": "enhdtv.com",
-  "srcs": [
-   "dearbulut-ar",
-   "herberthe-o_all",
-   "iptvorg-ar",
-   "iptvorg-index"
-  ]
- },
- {
   "name": "Canal 21 TV",
   "cats": [
    "argentina"
@@ -3506,32 +3400,6 @@
   "nstreams": 1,
   "geo": "unproven",
   "cdn": "arcast.live",
-  "srcs": [
-   "dearbulut-ar",
-   "herberthe-o_all",
-   "iptvorg-ar",
-   "iptvorg-index"
-  ]
- },
- {
-  "name": "Canal 7 Neuquén",
-  "cats": [
-   "argentina"
-  ],
-  "country": "ar",
-  "group": "Argentina",
-  "logo": "https://i.ibb.co/BrvQsWm/C7neuquenlogo2023.png",
-  "tvgId": "Canal7Neuquen.ar",
-  "urls": [
-   "https://stream.arcast.com.ar/c7nq/ngrp:c7nq_all/playlist.m3u8"
-  ],
-  "w": 1280,
-  "h": 720,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "unproven",
-  "cdn": "com.ar",
   "srcs": [
    "dearbulut-ar",
    "herberthe-o_all",
@@ -4438,9 +4306,10 @@
   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/512px-FOX_Sports_logo.svg.png",
   "tvgId": "FoxSports.ar",
   "urls": [
-   "http://38.3.176.165:15002/play/a19h/index.m3u8",
-   "http://177.53.153.207:8000/play/a008/index.m3u8",
-   "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8"
+   "http://38.190.100.202:8000/play/a06n/index.m3u8",
+   "http://186.33.57.100:8000/play/a21u/index.m3u8",
+   "http://200.50.155.180:8010/play/a0h08/index.m3u8",
+   "http://177.53.153.207:8000/play/a008/index.m3u8"
   ],
   "w": 1920,
   "h": 1080,
@@ -4456,7 +4325,7 @@
    "roku",
    "musthave"
   ],
-  "url": "http://38.3.176.165:15002/play/a19h/index.m3u8"
+  "url": "http://38.190.100.202:8000/play/a06n/index.m3u8"
  },
  {
   "name": "beIN Sports Extra",
@@ -4636,7 +4505,7 @@
    "http://181.115.239.66:8000/play/a05x/index.m3u8",
    "http://200.59.191.177:8000/play/a0pz/index.m3u8",
    "http://190.108.83.69:8000/play/a04h/index.m3u8",
-   "http://38.226.49.253:8000/play/a065/index.m3u8"
+   "http://186.33.57.100:8000/play/a15w/index.m3u8"
   ],
   "w": 1280,
   "h": 720,
@@ -4648,10 +4517,11 @@
   "srcs": [
    "herberthe-all",
    "musthave"
-  ]
+  ],
+  "url": "http://181.115.239.66:8000/play/a05x/index.m3u8"
  },
  {
-  "name": "TNT Sports",
+  "name": "TNT Sports Premium",
   "cats": [
    "argentina",
    "futbol"
@@ -4661,8 +4531,7 @@
   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021.svg/960px-TNT_Sports_2021.svg.png",
   "tvgId": "TNTSports.ar",
   "urls": [
-   "http://192.168.100.53:8178/tnt-ar.m3u8",
-   "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/86.m3u8"
+   "http://181.209.37.74:8001/play/a06z/index.m3u8?token=miguel2026"
   ],
   "w": 1920,
   "h": 1080,
@@ -4673,7 +4542,8 @@
   "cdn": "192.168.100.53",
   "srcs": [
    "builtins"
-  ]
+  ],
+  "url": "http://181.209.37.74:8001/play/a06z/index.m3u8?token=miguel2026"
  },
  {
   "name": "ICI Montreal",
@@ -4841,7 +4711,7 @@
   "tvgId": "ESPN7.ar",
   "urls": [
    "http://181.78.8.199:8000/play/a0ki/index.m3u8",
-   "http://38.210.3.64:8090/play/a0e6/index.m3u8",
+   "http://186.33.57.100:8000/play/a1a5/index.m3u8",
    "http://38.3.176.165:15002/play/a0hc/index.m3u8"
   ],
   "w": 1280,
