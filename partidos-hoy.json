@@ -1,7 +1,7 @@
 {
   "date": "2026-12-19",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-19T00:07:20-03:00",
+  "builtAt": "2026-12-19T02:06:28-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
@@ -72,14 +72,8 @@
       "kickoffMs": 1797690600000,
       "time": "11:30",
       "status": "pre",
-      "maybe": [
-        "ESPNPremium.cl",
-        "ESPN.cl",
-        "ESPN2.cl",
-        "ESPN.ar",
-        "ESPN2.ar"
-      ],
-      "bind": "guess"
+      "tvgId": "SporTV.br",
+      "bind": "epg"
     },
     {
       "id": "401884696",
