@@ -1,7 +1,7 @@
 {
   "date": "2026-12-20",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-20T10:06:18-03:00",
+  "builtAt": "2026-12-20T12:06:20-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
@@ -29,7 +29,7 @@
       "kickoff": "2026-12-20T08:30:00-03:00",
       "kickoffMs": 1797766200000,
       "time": "08:30",
-      "status": "in",
+      "status": "post",
       "maybe": [
         "SkySportCalcio.it",
         "DAZN1.it"
@@ -45,7 +45,7 @@
       "kickoff": "2026-12-20T10:00:00-03:00",
       "kickoffMs": 1797771600000,
       "time": "10:00",
-      "status": "in",
+      "status": "post",
       "tvgId": "ESPNDeportes.us",
       "bind": "epg"
     },
@@ -53,12 +53,12 @@
       "id": "401891811",
       "slug": "nhl",
       "league": "NHL",
-      "home": "Ottawa Senators",
-      "away": "Chicago Blackhawks",
+      "home": "Chicago Blackhawks",
+      "away": "Ottawa Senators",
       "kickoff": "2026-12-20T10:00:00-03:00",
       "kickoffMs": 1797771600000,
       "time": "10:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPN2.br",
       "bind": "epg"
     },
@@ -71,7 +71,7 @@
       "kickoff": "2026-12-20T11:00:00-03:00",
       "kickoffMs": 1797775200000,
       "time": "11:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "SkySportsPremierLeague.uk",
       "bind": "epg"
     },
@@ -84,7 +84,7 @@
       "kickoff": "2026-12-20T11:00:00-03:00",
       "kickoffMs": 1797775200000,
       "time": "11:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPN4.br",
       "bind": "epg"
     },
@@ -97,7 +97,7 @@
       "kickoff": "2026-12-20T11:00:00-03:00",
       "kickoffMs": 1797775200000,
       "time": "11:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SkySportsPremierLeague.uk",
         "ESPN.cl",
@@ -115,7 +115,7 @@
       "kickoff": "2026-12-20T11:00:00-03:00",
       "kickoffMs": 1797775200000,
       "time": "11:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SkySportCalcio.it",
         "DAZN1.it"
@@ -131,7 +131,7 @@
       "kickoff": "2026-12-20T11:00:00-03:00",
       "kickoffMs": 1797775200000,
       "time": "11:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SkySportCalcio.it",
         "DAZN1.it"
@@ -147,7 +147,7 @@
       "kickoff": "2026-12-20T11:30:00-03:00",
       "kickoffMs": 1797777000000,
       "time": "11:30",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPNPremium.cl",
       "bind": "epg"
     },
