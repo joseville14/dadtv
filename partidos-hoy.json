@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-21T18:06:17-03:00",
+  "builtAt": "2026-12-21T20:06:33-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
@@ -29,7 +29,7 @@
       "kickoff": "2026-12-21T16:00:00-03:00",
       "kickoffMs": 1797879600000,
       "time": "16:00",
-      "status": "in",
+      "status": "post",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -48,7 +48,7 @@
       "kickoff": "2026-12-21T17:00:00-03:00",
       "kickoffMs": 1797883200000,
       "time": "17:00",
-      "status": "in",
+      "status": "post",
       "tvgId": "SkySportsPremierLeague.uk",
       "bind": "epg"
     },
@@ -61,7 +61,7 @@
       "kickoff": "2026-12-21T17:00:00-03:00",
       "kickoffMs": 1797883200000,
       "time": "17:00",
-      "status": "in",
+      "status": "post",
       "tvgId": "DSports.us",
       "bind": "epg"
     },
