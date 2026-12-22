@@ -1,7 +1,7 @@
 {
   "date": "2026-12-21",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-21T20:06:33-03:00",
+  "builtAt": "2026-12-21T22:06:18-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
@@ -74,7 +74,7 @@
       "kickoff": "2026-12-21T21:00:00-03:00",
       "kickoffMs": 1797897600000,
       "time": "21:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -93,7 +93,7 @@
       "kickoff": "2026-12-21T21:00:00-03:00",
       "kickoffMs": 1797897600000,
       "time": "21:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
