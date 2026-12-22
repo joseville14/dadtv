@@ -694,7 +694,6 @@
   "urls": [
    "https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/chv/chv.smil/playlist.m3u8",
    "http://190.60.59.60:8000/play/a0t7/index.m3u8",
-   "http://205.235.6.29:8000/play/a10w/index.m3u8",
    "http://186.148.196.250:81/play/a0co/index.m3u8",
    "http://181.115.239.66:8000/play/a05z/index.m3u8"
   ],
@@ -723,7 +722,7 @@
   "urls": [
    "https://v2.tustreaming.cl/chinachannel/index.m3u8"
   ],
-  "w": 1280,
+  "w": 1278,
   "h": 720,
   "vcodec": "h264",
   "acodec": "aac",
@@ -855,19 +854,21 @@
   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Mega_2_logo_2022.svg/512px-Mega_2_logo_2022.svg.png",
   "tvgId": "Mega2.cl",
   "urls": [
-   "http://15.204.196.147:22880/MEGA2-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8"
+   "http://38.224.48.4:8000/play/a0yn/index.m3u8",
+   "http://186.33.57.100:8000/play/a2q5/index.m3u8"
   ],
   "w": 1920,
   "h": 1080,
   "vcodec": "h264",
-  "acodec": "aac",
+  "acodec": "mp2",
   "nstreams": 1,
   "geo": "global",
   "cdn": "15.204.196.147",
   "srcs": [
    "freetv-cl",
    "verified-manual"
-  ]
+  ],
+  "url": "http://38.224.48.4:8000/play/a0yn/index.m3u8"
  },
  {
   "name": "Décima TV (Ancud) (1) [CL]",
@@ -1407,8 +1408,7 @@
   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/MegaNoticias2026.png/330px-MegaNoticias2026.png",
   "tvgId": "Meganoticias.cl",
   "urls": [
-   "https://pantera1-100gb-cl-movistar.dps.live/mega/mega.smil/playlist.m3u8",
-   "http://15.204.196.147:22880/MEGANOTICIA-MEGAMEDIA-EE.UU-PROVEEDOR/video.m3u8"
+   "https://pantera1-100gb-cl-movistar.dps.live/mega/mega.smil/playlist.m3u8"
   ],
   "w": 1920,
   "h": 1080,
@@ -1420,33 +1420,8 @@
   "srcs": [
    "jsonteles-cl",
    "verified-manual"
-  ]
- },
- {
-  "name": "MTNA TV",
-  "cats": [
-   "chile"
   ],
-  "country": "cl",
-  "group": "Chile",
-  "logo": "https://i.imgur.com/v7SA92F.png",
-  "tvgId": "MTNATV.cl",
-  "urls": [
-   "https://live.mtna.tv/hls/mtna/mtna.m3u8"
-  ],
-  "w": 1920,
-  "h": 1080,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "unproven",
-  "cdn": "mtna.tv",
-  "srcs": [
-   "dearbulut-cl",
-   "herberthe-o_all",
-   "iptvorg-cl",
-   "iptvorg-index"
-  ]
+  "url": "https://pantera1-100gb-cl-movistar.dps.live/mega/mega.smil/playlist.m3u8"
  },
  {
   "name": "Mundos Lacustres TV",
@@ -1618,32 +1593,6 @@
   ],
   "w": 1280,
   "h": 720,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "unproven",
-  "cdn": "tustreaming.cl",
-  "srcs": [
-   "dearbulut-cl",
-   "herberthe-o_all",
-   "iptvorg-cl",
-   "iptvorg-index"
-  ]
- },
- {
-  "name": "Oli TV",
-  "cats": [
-   "chile"
-  ],
-  "country": "cl",
-  "group": "Chile",
-  "logo": "https://i.imgur.com/2emMRvf.jpeg",
-  "tvgId": "OliTV.cl",
-  "urls": [
-   "https://v4.tustreaming.cl/retroplaytv/index.m3u8"
-  ],
-  "w": 1920,
-  "h": 1080,
   "vcodec": "h264",
   "acodec": "aac",
   "nstreams": 1,
@@ -1981,7 +1930,7 @@
   "logo": "https://i.imgur.com/oYQoWAB.png",
   "tvgId": "SensacionCosta.cl",
   "urls": [
-   "https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8"
+   "https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8?PlaylistM3UCL"
   ],
   "w": 1920,
   "h": 1080,
@@ -1995,7 +1944,8 @@
    "herberthe-o_all",
    "iptvorg-cl",
    "iptvorg-index"
-  ]
+  ],
+  "url": "https://tvcosta.gleeze.com/memfs/4d48db09-0b1e-4803-8da7-22be388bdd7e.m3u8?PlaylistM3UCL"
  },
  {
   "name": "Contivisión",
@@ -2021,29 +1971,6 @@
   "srcs": [
    "m3u-cl",
    "verified-manual"
-  ]
- },
- {
-  "name": "SUR TV",
-  "cats": [
-   "chile"
-  ],
-  "country": "cl",
-  "group": "Chile",
-  "logo": "https://i.imgur.com/wDCqoor.png",
-  "tvgId": "SURTV.cl",
-  "urls": [
-   "https://surtv-2.mddsoluciones.cl/play/ZZZ-WEB-001:ULpj2JxXM9/live/surtvweb/playlist.m3u8"
-  ],
-  "w": 1920,
-  "h": 1080,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "unproven",
-  "cdn": "mddsoluciones.cl",
-  "srcs": [
-   "dearbulut-cl"
   ]
  },
  {
@@ -3145,32 +3072,6 @@
   ]
  },
  {
-  "name": "Canal 2 Gualeguay",
-  "cats": [
-   "argentina"
-  ],
-  "country": "ar",
-  "group": "Argentina",
-  "logo": "https://i.imgur.com/TOlncyp.png",
-  "tvgId": "Canal2Gualeguay.ar",
-  "urls": [
-   "https://stream.arcast.net:4443/gualeguay/gualeguay/playlist.m3u8"
-  ],
-  "w": 1280,
-  "h": 720,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "unproven",
-  "cdn": "arcast.net",
-  "srcs": [
-   "dearbulut-ar",
-   "herberthe-o_all",
-   "iptvorg-ar",
-   "iptvorg-index"
-  ]
- },
- {
   "name": "Canal 2 Mar del Plata",
   "cats": [
    "argentina"
@@ -3259,12 +3160,12 @@
   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/500px-Canal_26_logo_%282022%29.svg.png",
   "tvgId": "Canal26.ar",
   "urls": [
-   "https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8"
+   "http://192.168.100.53:8178/canal26.m3u8"
   ],
-  "w": 1920,
-  "h": 1080,
-  "vcodec": "h264",
-  "acodec": "aac",
+  "w": 0,
+  "h": 0,
+  "vcodec": "",
+  "acodec": "",
   "nstreams": 1,
   "geo": "likely",
   "cdn": "net.ar",
@@ -3274,8 +3175,11 @@
    "iptvorg-ar",
    "iptvorg-index",
    "iptvorg-news",
-   "musthave"
-  ]
+   "musthave",
+   "youtube-refresh"
+  ],
+  "url": "http://192.168.100.53:8178/canal26.m3u8",
+  "probe": "ytproxy-live"
  },
  {
   "name": "Canal 3 Tacural",
@@ -3470,32 +3374,6 @@
   "tvgId": "Canal79MardelPlata.ar",
   "urls": [
    "https://streamconex.com:19360/mardelplata/mardelplata.m3u8"
-  ],
-  "w": 1280,
-  "h": 720,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "unproven",
-  "cdn": "streamconex.com",
-  "srcs": [
-   "dearbulut-ar",
-   "herberthe-o_all",
-   "iptvorg-ar",
-   "iptvorg-index"
-  ]
- },
- {
-  "name": "Canal 79 Puan",
-  "cats": [
-   "argentina"
-  ],
-  "country": "ar",
-  "group": "Argentina",
-  "logo": "https://i.imgur.com/HYuSqJy.png",
-  "tvgId": "Canal79Puan.ar",
-  "urls": [
-   "https://streamconex.com:19360/puan/puan.m3u8"
   ],
   "w": 1280,
   "h": 720,
@@ -3954,58 +3832,6 @@
   ]
  },
  {
-  "name": "Radiocanal San Francisco",
-  "cats": [
-   "argentina"
-  ],
-  "country": "ar",
-  "group": "Argentina",
-  "logo": "https://i.ibb.co/NNyDWsz/download-8.png",
-  "tvgId": "Radiocanal.ar",
-  "urls": [
-   "http://204.199.3.2/.m3u8"
-  ],
-  "w": 1920,
-  "h": 1080,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "unproven",
-  "cdn": "204.199.3.2",
-  "srcs": [
-   "dearbulut-ar",
-   "herberthe-o_all",
-   "iptvorg-ar",
-   "iptvorg-index"
-  ]
- },
- {
-  "name": "RTN (Neuquén)",
-  "cats": [
-   "argentina"
-  ],
-  "country": "ar",
-  "group": "Argentina",
-  "logo": "https://i.imgur.com/8xqYg4C.png",
-  "tvgId": "RTN.ar",
-  "urls": [
-   "https://media.neuquen.gov.ar/rtn/television/media.m3u8"
-  ],
-  "w": 1280,
-  "h": 720,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "unproven",
-  "cdn": "gov.ar",
-  "srcs": [
-   "dearbulut-ar",
-   "herberthe-o_all",
-   "iptvorg-ar",
-   "iptvorg-index"
-  ]
- },
- {
   "name": "Sicardi TV",
   "cats": [
    "argentina"
@@ -4119,10 +3945,10 @@
   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png",
   "tvgId": "Telefe.ar",
   "urls": [
-   "https://cdnbarinas.tvzamora.com/telefe/index.m3u8",
+   "http://45.188.229.33:8000/play/a1dm/index.m3u8",
+   "http://200.50.155.180:8010/play/a0h1w/index.m3u8",
    "http://181.224.255.210:8001/play/a0q5/index.m3u8",
    "http://45.5.117.57:8200/play/a0hp/index.m3u8",
-   "http://181.78.197.59:8000/play/a070/index.m3u8",
    "http://192.168.100.53:8178/telefe-noticias.m3u8"
   ],
   "w": 720,
@@ -4136,34 +3962,7 @@
    "dearbulut-ar",
    "musthave"
   ],
-  "url": "https://cdnbarinas.tvzamora.com/telefe/index.m3u8"
- },
- {
-  "name": "Telemax",
-  "cats": [
-   "argentina"
-  ],
-  "country": "ar",
-  "group": "Argentina",
-  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/13/Telemax_Argentina_%282018%29.png/960px-Telemax_Argentina_%282018%29.png",
-  "tvgId": "Telemax.ar",
-  "urls": [
-   "https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8"
-  ],
-  "w": 1920,
-  "h": 1080,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "likely",
-  "cdn": "net.ar",
-  "srcs": [
-   "dearbulut-ar",
-   "herberthe-o_all",
-   "iptvorg-ar",
-   "iptvorg-index",
-   "musthave"
-  ]
+  "url": "http://45.188.229.33:8000/play/a1dm/index.m3u8"
  },
  {
   "name": "Telpin TV Canal 2 HD",
@@ -4389,32 +4188,6 @@
   ]
  },
  {
-  "name": "ESPN",
-  "cats": [
-   "futbol"
-  ],
-  "country": "br",
-  "group": "Futbol",
-  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-  "tvgId": "ESPN.br",
-  "urls": [
-   "http://181.78.197.59:8000/play/a07z/index.m3u8"
-  ],
-  "w": 1920,
-  "h": 1080,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "unproven",
-  "cdn": "181.78.197.59",
-  "srcs": [
-   "dearbulut-sports",
-   "herberthe-o_all",
-   "iptvorg-index",
-   "iptvorg-sports"
-  ]
- },
- {
   "name": "ESPN 2",
   "cats": [
    "argentina",
@@ -4450,8 +4223,7 @@
   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
   "tvgId": "ESPN3.ar",
   "urls": [
-   "http://181.115.239.66:8000/play/a00o/index.m3u8",
-   "http://190.61.101.11:7050/play/a05d/index.m3u8"
+   "http://181.115.239.66:8000/play/a00o/index.m3u8"
   ],
   "w": 1280,
   "h": 720,
@@ -4463,33 +4235,8 @@
   "srcs": [
    "herberthe-all",
    "musthave"
-  ]
- },
- {
-  "name": "ESPN 4",
-  "cats": [
-   "futbol"
   ],
-  "country": "br",
-  "group": "Futbol",
-  "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
-  "tvgId": "ESPN4.br",
-  "urls": [
-   "http://181.78.197.59:8000/play/a07n/index.m3u8"
-  ],
-  "w": 1920,
-  "h": 1080,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "unproven",
-  "cdn": "181.78.197.59",
-  "srcs": [
-   "dearbulut-sports",
-   "herberthe-o_all",
-   "iptvorg-index",
-   "iptvorg-sports"
-  ]
+  "url": "http://181.115.239.66:8000/play/a00o/index.m3u8"
  },
  {
   "name": "ESPN 4",
@@ -4895,29 +4642,6 @@
   ]
  },
  {
-  "name": "Mega Ficción",
-  "cats": [
-   "chile"
-  ],
-  "country": "cl",
-  "group": "Chile",
-  "logo": "https://i.imgur.com/aQdhJie.png",
-  "tvgId": "MegaFiccion.cl",
-  "urls": [
-   "http://15.204.196.147:22880/MEGAFICCION-MEGAMEDIA-EE.UU-PROVEEDOR/index.m3u8"
-  ],
-  "w": 1920,
-  "h": 1080,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "global",
-  "cdn": "15.204.196.147",
-  "srcs": [
-   "fresh-leads-20261113"
-  ]
- },
- {
   "name": "Studio Universal",
   "cats": [
    "chile",
@@ -5001,8 +4725,8 @@
   "logo": "https://i.imgur.com/00tsvjE.png",
   "tvgId": "ESPN2.us",
   "urls": [
-   "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8",
-   "http://4.30.180.36:8420/espn2/index.m3u8?token=test"
+   "http://23.237.104.27:8080/USA_ESPN2/index.m3u8",
+   "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
   ],
   "w": 1280,
   "h": 720,
@@ -5013,7 +4737,8 @@
   "cdn": "85.237.89.160",
   "srcs": [
    "fresh-leads-20261113"
-  ]
+  ],
+  "url": "http://23.237.104.27:8080/USA_ESPN2/index.m3u8"
  },
  {
   "name": "ESPNU",
@@ -5213,8 +4938,7 @@
   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Vice_TV_logo.svg/960px-Vice_TV_logo.svg.png",
   "tvgId": "VICETV.us",
   "urls": [
-   "https://vicetv-vicefast1-firetv.amagi.tv/playlist.m3u8",
-   "https://live-manifest.production-public.tubi.io/live/3c0e97d2-21cc-49dd-a486-c268b0c2b93b/playlist.m3u8"
+   "https://vicetv-vicefast1-firetv.amagi.tv/playlist.m3u8"
   ],
   "w": 1920,
   "h": 1080,
@@ -5225,7 +4949,8 @@
   "cdn": "amagi.tv",
   "srcs": [
    "fresh-leads-20261120"
-  ]
+  ],
+  "url": "https://vicetv-vicefast1-firetv.amagi.tv/playlist.m3u8"
  },
  {
   "name": "Crime + Investigation",
@@ -5559,7 +5284,7 @@
   "logo": "https://i.imgur.com/LnyVa5H.png",
   "tvgId": "ATVSur.pe",
   "urls": [
-   "http://190.93.224.42/ATV-SUR/index.m3u8"
+   "http://38.224.231.176:8000/play/a0e1/index.m3u8"
   ],
   "w": 1440,
   "h": 1080,
@@ -5570,7 +5295,8 @@
   "cdn": "190.93.224.42",
   "srcs": [
    "fresh-leads-20261113"
-  ]
+  ],
+  "url": "http://38.224.231.176:8000/play/a0e1/index.m3u8"
  },
  {
   "name": "América Televisión",
@@ -5609,27 +5335,6 @@
   "vcodec": "h264",
   "acodec": "aac",
   "nstreams": 2,
-  "geo": "global",
-  "cdn": "190.93.224.42",
-  "srcs": [
-   "fresh-leads-20261113"
-  ]
- },
- {
-  "name": "Justicia TV",
-  "cats": [],
-  "country": "pe",
-  "group": "Peru",
-  "logo": "https://i.imgur.com/VOjLXJd.png",
-  "tvgId": "JusticiaTV.pe",
-  "urls": [
-   "http://190.93.224.42/JUSTICIA-TV/index.m3u8"
-  ],
-  "w": 1920,
-  "h": 1080,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
   "geo": "global",
   "cdn": "190.93.224.42",
   "srcs": [
@@ -5712,27 +5417,6 @@
   "tvgId": "TVPeruNoticias.pe",
   "urls": [
    "http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8"
-  ],
-  "w": 1920,
-  "h": 1080,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "global",
-  "cdn": "190.93.224.42",
-  "srcs": [
-   "fresh-leads-20261113"
-  ]
- },
- {
-  "name": "Trivu TV",
-  "cats": [],
-  "country": "pe",
-  "group": "Peru",
-  "logo": "https://i.imgur.com/QrUYjOS.png",
-  "tvgId": "Trivu.pe",
-  "urls": [
-   "http://190.93.224.42/TRIVU-TV/index.m3u8"
   ],
   "w": 1920,
   "h": 1080,
