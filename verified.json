@@ -497,32 +497,6 @@
   ]
  },
  {
-  "name": "Caldera Vision",
-  "cats": [
-   "chile"
-  ],
-  "country": "cl",
-  "group": "Chile",
-  "logo": "https://i.imgur.com/A3Jiffe.png",
-  "tvgId": "CalderaVision.cl",
-  "urls": [
-   "https://tv.arkeo.cl:1936/kymczwbrge/kymczwbrge/playlist.m3u8"
-  ],
-  "w": 1280,
-  "h": 720,
-  "vcodec": "h264",
-  "acodec": "aac",
-  "nstreams": 1,
-  "geo": "unproven",
-  "cdn": "arkeo.cl",
-  "srcs": [
-   "dearbulut-cl",
-   "herberthe-o_all",
-   "iptvorg-cl",
-   "iptvorg-index"
-  ]
- },
- {
   "name": "Campo Abierto TV",
   "cats": [
    "chile"
@@ -3338,32 +3312,6 @@
   ]
  },
  {
-  "name": "Canal 79 La Costa",
-  "cats": [
-   "argentina"
-  ],
-  "country": "ar",
-  "group": "Argentina",
-  "logo": "https://i.imgur.com/HYuSqJy.png",
-  "tvgId": "Canal79LaCosta.ar",
-  "urls": [
-   "https://streamconex.com:19360/lacosta/lacosta.m3u8"
-  ],
-  "w": 1920,
-  "h": 1080,
-  "vcodec": "h264",
-  "acodec": "mp3",
-  "nstreams": 1,
-  "geo": "unproven",
-  "cdn": "streamconex.com",
-  "srcs": [
-   "dearbulut-ar",
-   "herberthe-o_all",
-   "iptvorg-ar",
-   "iptvorg-index"
-  ]
- },
- {
   "name": "Canal 79 Mar del Plata",
   "cats": [
    "argentina"
@@ -4169,8 +4117,7 @@
   "urls": [
    "https://bein-esp-xumo.amagi.tv/playlist.m3u8",
    "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
-   "https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8",
-   "http://168.228.44.241:9997/play/a06q/index.m3u8"
+   "https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8"
   ],
   "w": 1920,
   "h": 1080,
@@ -4178,14 +4125,15 @@
   "acodec": "aac",
   "nstreams": 4,
   "geo": "global",
-  "cdn": "amagi.tv",
+  "cdn": "bein-esp-xumo.amagi.tv",
   "srcs": [
    "dearbulut-sports",
    "herberthe-o_all",
    "iptvorg-index",
    "iptvorg-sports",
    "iptvorg-us"
-  ]
+  ],
+  "url": "https://bein-esp-xumo.amagi.tv/playlist.m3u8"
  },
  {
   "name": "ESPN 2",
@@ -4278,15 +4226,17 @@
   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/TNT_Sports_2021.svg/960px-TNT_Sports_2021.svg.png",
   "tvgId": "TNTSports.ar",
   "urls": [
-   "http://181.209.37.74:8001/play/a06z/index.m3u8?token=miguel2026"
+   "http://181.209.37.74:8001/play/a06z/index.m3u8?token=miguel2026",
+   "http://cdn98.com:80/play/live.php?mac=00:1A:79:10:A8:B5&stream=926449&extension=m3u8&play_token=zBlQXQfAjm",
+   "http://cdn98.com:80/play/live.php?mac=00:1A:79:10:A8:B5&stream=2167719&extension=m3u8&play_token=zBlQXQfAjm"
   ],
-  "w": 1920,
+  "w": 1280,
   "h": 1080,
   "vcodec": "h264",
   "acodec": "aac",
   "nstreams": 2,
   "geo": "likely",
-  "cdn": "192.168.100.53",
+  "cdn": "181.209.37.74",
   "srcs": [
    "builtins"
   ],
@@ -4580,7 +4530,7 @@
   "logo": "https://i.imgur.com/sxrYc3Q.png",
   "tvgId": "AgriculturaTV.cl",
   "urls": [
-   "https://redirector.rudo.video/hls-video/ey6283je82983je9823je8jowowiekldk9838274/921tv/921tv.smil/playlist.m3u8"
+   "https://unlimited2-cl-isp.dps.live/921tv/921tv.smil/playlist.m3u8"
   ],
   "w": 1920,
   "h": 1080,
@@ -4588,10 +4538,11 @@
   "acodec": "aac",
   "nstreams": 1,
   "geo": "global",
-  "cdn": "rudo.video",
+  "cdn": "unlimited2-cl-isp.dps.live",
   "srcs": [
    "verified-manual"
-  ]
+  ],
+  "url": "https://unlimited2-cl-isp.dps.live/921tv/921tv.smil/playlist.m3u8"
  },
  {
   "name": "Canal 11 Aysén",
@@ -4652,20 +4603,20 @@
   "logo": "",
   "tvgId": "StudioUniversal.cl",
   "urls": [
-   "http://168.228.44.241:9997/play/a064/index.m3u8",
+   "http://177.53.152.117:8000/play/a03w/index.m3u8",
    "http://181.119.177.253:8000/play/a0db/index.m3u8"
   ],
   "w": 1920,
   "h": 1080,
   "vcodec": "h264",
-  "acodec": "aac",
+  "acodec": "mp2",
   "nstreams": 1,
   "geo": "global",
-  "cdn": "45.184.109.10",
+  "cdn": "177.53.152.117",
   "srcs": [
    "fresh-leads-20261113"
   ],
-  "url": "http://168.228.44.241:9997/play/a064/index.m3u8"
+  "url": "http://177.53.152.117:8000/play/a03w/index.m3u8"
  },
  {
   "name": "Space",
@@ -4678,20 +4629,20 @@
   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/SpaceLogo.svg/960px-SpaceLogo.svg.png",
   "tvgId": "Space.ar",
   "urls": [
-   "http://168.228.44.241:9997/play/a02x/index.m3u8",
+   "http://190.121.140.222:8081/SPACE/index.m3u8",
    "http://181.119.177.253:8000/play/a0el/index.m3u8"
   ],
-  "w": 1280,
-  "h": 720,
+  "w": 1920,
+  "h": 1080,
   "vcodec": "h264",
   "acodec": "aac",
   "nstreams": 2,
   "geo": "global",
-  "cdn": "45.134.141.161",
+  "cdn": "190.121.140.222",
   "srcs": [
    "fresh-leads-20261113"
   ],
-  "url": "http://168.228.44.241:9997/play/a02x/index.m3u8"
+  "url": "http://190.121.140.222:8081/SPACE/index.m3u8"
  },
  {
   "name": "TNT Novelas",
@@ -4725,7 +4676,7 @@
   "logo": "https://i.imgur.com/00tsvjE.png",
   "tvgId": "ESPN2.us",
   "urls": [
-   "http://23.237.104.27:8080/USA_ESPN2/index.m3u8",
+   "http://edge02.cdn.omxx.net/live/en/us/unit/espn2/index.m3u8",
    "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
   ],
   "w": 1280,
@@ -4734,11 +4685,11 @@
   "acodec": "aac",
   "nstreams": 2,
   "geo": "global",
-  "cdn": "85.237.89.160",
+  "cdn": "edge02.cdn.omxx.net",
   "srcs": [
    "fresh-leads-20261113"
   ],
-  "url": "http://23.237.104.27:8080/USA_ESPN2/index.m3u8"
+  "url": "http://edge02.cdn.omxx.net/live/en/us/unit/espn2/index.m3u8"
  },
  {
   "name": "ESPNU",
@@ -5009,6 +4960,7 @@
   "logo": "https://i.imgur.com/OuogLHx.png",
   "tvgId": "BloombergTV.us",
   "urls": [
+   "https://bloomberg.com/media-manifest/streams/phoenix-us.m3u8",
    "http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8"
   ],
   "w": 1920,
@@ -5017,10 +4969,11 @@
   "acodec": "aac",
   "nstreams": 1,
   "geo": "global",
-  "cdn": "23.237.104.106",
+  "cdn": "bloomberg.com",
   "srcs": [
    "fresh-leads-20261113"
-  ]
+  ],
+  "url": "https://bloomberg.com/media-manifest/streams/phoenix-us.m3u8"
  },
  {
   "name": "Bloomberg Originals",
@@ -5263,18 +5216,19 @@
   "logo": "https://i.imgur.com/eUzYZfg.png",
   "tvgId": "ATV.pe",
   "urls": [
-   "http://190.93.224.42/ATV/index.m3u8"
+   "http://38.3.176.165:15002/play/a04s/index.m3u8"
   ],
-  "w": 1440,
+  "w": 1920,
   "h": 1080,
   "vcodec": "h264",
-  "acodec": "aac",
+  "acodec": "aac_latm",
   "nstreams": 1,
   "geo": "global",
-  "cdn": "190.93.224.42",
+  "cdn": "38.3.176.165",
   "srcs": [
    "fresh-leads-20261113"
-  ]
+  ],
+  "url": "http://38.3.176.165:15002/play/a04s/index.m3u8"
  },
  {
   "name": "ATV Sur",
@@ -5416,18 +5370,19 @@
   "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/TV_Per%C3%BA_Noticias_-_2019_logo.png/960px-TV_Per%C3%BA_Noticias_-_2019_logo.png",
   "tvgId": "TVPeruNoticias.pe",
   "urls": [
-   "http://190.93.224.42/TV-PERU-NOTICIAS/index.m3u8"
+   "http://38.224.48.4:8000/play/a0f8/index.m3u8"
   ],
-  "w": 1920,
-  "h": 1080,
+  "w": 720,
+  "h": 480,
   "vcodec": "h264",
   "acodec": "aac",
   "nstreams": 1,
   "geo": "global",
-  "cdn": "190.93.224.42",
+  "cdn": "38.224.48.4",
   "srcs": [
    "fresh-leads-20261113"
-  ]
+  ],
+  "url": "http://38.224.48.4:8000/play/a0f8/index.m3u8"
  },
  {
   "name": "Willax TV",
@@ -5437,18 +5392,19 @@
   "logo": "https://i.imgur.com/bZnDDPH.png",
   "tvgId": "WillaxTV.pe",
   "urls": [
-   "http://190.93.224.42/WILLAX/index.m3u8"
+   "http://190.119.168.226:4000/play/a02k/index.m3u8"
   ],
-  "w": 1440,
-  "h": 1080,
+  "w": 1280,
+  "h": 720,
   "vcodec": "h264",
-  "acodec": "aac",
+  "acodec": "mp2",
   "nstreams": 1,
   "geo": "global",
-  "cdn": "190.93.224.42",
+  "cdn": "190.119.168.226",
   "srcs": [
    "fresh-leads-20261113"
-  ]
+  ],
+  "url": "http://190.119.168.226:4000/play/a02k/index.m3u8"
  },
  {
   "name": "Exitosa",
@@ -5460,18 +5416,19 @@
   "logo": "https://i.pinimg.com/280x280_RS/11/85/b6/1185b667fe3f80d7072359d7ce7ce52d.jpg",
   "tvgId": "ExitosaTV.pe",
   "urls": [
-   "http://190.93.224.42/EXITOSA/index.m3u8"
+   "http://45.186.254.75:8000/play/a0c8/index.m3u8"
   ],
   "w": 1920,
   "h": 1080,
   "vcodec": "h264",
-  "acodec": "aac",
+  "acodec": "aac_latm",
   "nstreams": 1,
   "geo": "global",
-  "cdn": "190.93.224.42",
+  "cdn": "45.186.254.75",
   "srcs": [
    "fresh-leads-20261113"
-  ]
+  ],
+  "url": "http://45.186.254.75:8000/play/a0c8/index.m3u8"
  },
  {
   "name": "ABC TV Paraguay",
