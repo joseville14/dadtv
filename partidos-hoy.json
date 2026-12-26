@@ -1,13 +1,13 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-25T22:06:19-03:00",
+  "builtAt": "2026-12-26T00:06:17-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
     "conmebol.libertadores": "ok 0",
     "conmebol.sudamericana": "ok 0",
-    "eng.1": "ok 0",
+    "eng.1": "ok 7",
     "esp.1": "ok 0",
     "ita.1": "ok 0",
     "ger.1": "ok 0",
@@ -17,7 +17,307 @@
     "usa.1": "ok 0",
     "uru.1": "ok 0",
     "bra.1": "ok 0",
-    "nhl": "ok 0"
+    "nhl": "ok 11"
   },
-  "matches": []
+  "matches": [
+    {
+      "id": "401878737",
+      "slug": "eng.1",
+      "league": "Premier League",
+      "home": "Aston Villa",
+      "away": "Leeds United",
+      "kickoff": "2026-12-26T09:30:00-03:00",
+      "kickoffMs": 1798288200000,
+      "time": "09:30",
+      "status": "pre",
+      "tvgId": "SkySportCalcio.it",
+      "bind": "epg"
+    },
+    {
+      "id": "401879197",
+      "slug": "eng.1",
+      "league": "Premier League",
+      "home": "Everton",
+      "away": "Sunderland",
+      "kickoff": "2026-12-26T12:00:00-03:00",
+      "kickoffMs": 1798297200000,
+      "time": "12:00",
+      "status": "pre",
+      "tvgId": "SkySportsPremierLeague.uk",
+      "bind": "epg"
+    },
+    {
+      "id": "401878734",
+      "slug": "eng.1",
+      "league": "Premier League",
+      "home": "Fulham",
+      "away": "Brighton & Hove Albion",
+      "kickoff": "2026-12-26T12:00:00-03:00",
+      "kickoffMs": 1798297200000,
+      "time": "12:00",
+      "status": "pre",
+      "maybe": [
+        "SkySportsPremierLeague.uk",
+        "ESPN.cl",
+        "ESPN2.cl",
+        "ESPN.ar"
+      ],
+      "bind": "guess"
+    },
+    {
+      "id": "401879196",
+      "slug": "eng.1",
+      "league": "Premier League",
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "kickoff": "2026-12-26T12:00:00-03:00",
+      "kickoffMs": 1798297200000,
+      "time": "12:00",
+      "status": "pre",
+      "tvgId": "SkySportsPremierLeague.uk",
+      "bind": "epg"
+    },
+    {
+      "id": "401878731",
+      "slug": "eng.1",
+      "league": "Premier League",
+      "home": "Tottenham Hotspur",
+      "away": "AFC Bournemouth",
+      "kickoff": "2026-12-26T12:00:00-03:00",
+      "kickoffMs": 1798297200000,
+      "time": "12:00",
+      "status": "pre",
+      "tvgId": "SkySportCalcio.it",
+      "bind": "epg"
+    },
+    {
+      "id": "401878733",
+      "slug": "eng.1",
+      "league": "Premier League",
+      "home": "Hull City",
+      "away": "Liverpool",
+      "kickoff": "2026-12-26T14:30:00-03:00",
+      "kickoffMs": 1798306200000,
+      "time": "14:30",
+      "status": "pre",
+      "tvgId": "SkySportsPremierLeague.uk",
+      "bind": "epg"
+    },
+    {
+      "id": "401878732",
+      "slug": "eng.1",
+      "league": "Premier League",
+      "home": "Newcastle United",
+      "away": "Manchester City",
+      "kickoff": "2026-12-26T17:00:00-03:00",
+      "kickoffMs": 1798315200000,
+      "time": "17:00",
+      "status": "pre",
+      "tvgId": "SkySportCalcio.it",
+      "bind": "epg"
+    },
+    {
+      "id": "401892994",
+      "slug": "nhl",
+      "league": "NHL",
+      "home": "Florida Panthers",
+      "away": "Tampa Bay Lightning",
+      "kickoff": "2026-12-26T20:00:00-03:00",
+      "kickoffMs": 1798326000000,
+      "time": "20:00",
+      "status": "pre",
+      "maybe": [
+        "SportsnetWest.ca",
+        "Sportsnet.ca",
+        "SportsnetOne.ca",
+        "Sportsnet360.ca",
+        "CBLTDT.ca"
+      ],
+      "bind": "guess"
+    },
+    {
+      "id": "401892995",
+      "slug": "nhl",
+      "league": "NHL",
+      "home": "Boston Bruins",
+      "away": "New York Islanders",
+      "kickoff": "2026-12-26T21:00:00-03:00",
+      "kickoffMs": 1798329600000,
+      "time": "21:00",
+      "status": "pre",
+      "maybe": [
+        "SportsnetWest.ca",
+        "Sportsnet.ca",
+        "SportsnetOne.ca",
+        "Sportsnet360.ca",
+        "CBLTDT.ca"
+      ],
+      "bind": "guess"
+    },
+    {
+      "id": "401892996",
+      "slug": "nhl",
+      "league": "NHL",
+      "home": "Buffalo Sabres",
+      "away": "New Jersey Devils",
+      "kickoff": "2026-12-26T21:00:00-03:00",
+      "kickoffMs": 1798329600000,
+      "time": "21:00",
+      "status": "pre",
+      "maybe": [
+        "SportsnetWest.ca",
+        "Sportsnet.ca",
+        "SportsnetOne.ca",
+        "Sportsnet360.ca",
+        "CBLTDT.ca"
+      ],
+      "bind": "guess"
+    },
+    {
+      "id": "401892997",
+      "slug": "nhl",
+      "league": "NHL",
+      "home": "Montreal Canadiens",
+      "away": "Toronto Maple Leafs",
+      "kickoff": "2026-12-26T21:00:00-03:00",
+      "kickoffMs": 1798329600000,
+      "time": "21:00",
+      "status": "pre",
+      "maybe": [
+        "SportsnetWest.ca",
+        "Sportsnet.ca",
+        "SportsnetOne.ca",
+        "Sportsnet360.ca",
+        "CBLTDT.ca"
+      ],
+      "bind": "guess"
+    },
+    {
+      "id": "401892999",
+      "slug": "nhl",
+      "league": "NHL",
+      "home": "Carolina Hurricanes",
+      "away": "Pittsburgh Penguins",
+      "kickoff": "2026-12-26T21:00:00-03:00",
+      "kickoffMs": 1798329600000,
+      "time": "21:00",
+      "status": "pre",
+      "maybe": [
+        "SportsnetWest.ca",
+        "Sportsnet.ca",
+        "SportsnetOne.ca",
+        "Sportsnet360.ca",
+        "CBLTDT.ca"
+      ],
+      "bind": "guess"
+    },
+    {
+      "id": "401893000",
+      "slug": "nhl",
+      "league": "NHL",
+      "home": "Nashville Predators",
+      "away": "Detroit Red Wings",
+      "kickoff": "2026-12-26T21:00:00-03:00",
+      "kickoffMs": 1798329600000,
+      "time": "21:00",
+      "status": "pre",
+      "maybe": [
+        "SportsnetWest.ca",
+        "Sportsnet.ca",
+        "SportsnetOne.ca",
+        "Sportsnet360.ca",
+        "CBLTDT.ca"
+      ],
+      "bind": "guess"
+    },
+    {
+      "id": "401893001",
+      "slug": "nhl",
+      "league": "NHL",
+      "home": "Minnesota Wild",
+      "away": "Winnipeg Jets",
+      "kickoff": "2026-12-26T21:00:00-03:00",
+      "kickoffMs": 1798329600000,
+      "time": "21:00",
+      "status": "pre",
+      "maybe": [
+        "SportsnetWest.ca",
+        "Sportsnet.ca",
+        "SportsnetOne.ca",
+        "Sportsnet360.ca",
+        "CBLTDT.ca"
+      ],
+      "bind": "guess"
+    },
+    {
+      "id": "401892998",
+      "slug": "nhl",
+      "league": "NHL",
+      "home": "Washington Capitals",
+      "away": "Columbus Blue Jackets",
+      "kickoff": "2026-12-26T22:00:00-03:00",
+      "kickoffMs": 1798333200000,
+      "time": "22:00",
+      "status": "pre",
+      "maybe": [
+        "SportsnetWest.ca",
+        "Sportsnet.ca",
+        "SportsnetOne.ca",
+        "Sportsnet360.ca",
+        "CBLTDT.ca"
+      ],
+      "bind": "guess"
+    },
+    {
+      "id": "401893002",
+      "slug": "nhl",
+      "league": "NHL",
+      "home": "Calgary Flames",
+      "away": "Vancouver Canucks",
+      "kickoff": "2026-12-27T00:00:00-03:00",
+      "kickoffMs": 1798340400000,
+      "time": "00:00",
+      "status": "pre",
+      "tvgId": "SportsnetWest.ca",
+      "bind": "epg"
+    },
+    {
+      "id": "401893003",
+      "slug": "nhl",
+      "league": "NHL",
+      "home": "Los Angeles Kings",
+      "away": "Utah Mammoth",
+      "kickoff": "2026-12-27T00:00:00-03:00",
+      "kickoffMs": 1798340400000,
+      "time": "00:00",
+      "status": "pre",
+      "maybe": [
+        "SportsnetWest.ca",
+        "Sportsnet.ca",
+        "SportsnetOne.ca",
+        "Sportsnet360.ca",
+        "CBLTDT.ca"
+      ],
+      "bind": "guess"
+    },
+    {
+      "id": "401893004",
+      "slug": "nhl",
+      "league": "NHL",
+      "home": "San Jose Sharks",
+      "away": "Vegas Golden Knights",
+      "kickoff": "2026-12-27T00:00:00-03:00",
+      "kickoffMs": 1798340400000,
+      "time": "00:00",
+      "status": "pre",
+      "maybe": [
+        "SportsnetWest.ca",
+        "Sportsnet.ca",
+        "SportsnetOne.ca",
+        "Sportsnet360.ca",
+        "CBLTDT.ca"
+      ],
+      "bind": "guess"
+    }
+  ]
 }
