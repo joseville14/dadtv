@@ -1,7 +1,7 @@
 {
   "date": "2026-12-26",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-26T18:06:19-03:00",
+  "builtAt": "2026-12-26T20:06:35-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
@@ -30,8 +30,13 @@
       "kickoffMs": 1798288200000,
       "time": "09:30",
       "status": "post",
-      "tvgId": "SkySportCalcio.it",
-      "bind": "epg"
+      "maybe": [
+        "SkySportsPremierLeague.uk",
+        "ESPN.cl",
+        "ESPN2.cl",
+        "ESPN.ar"
+      ],
+      "bind": "guess"
     },
     {
       "id": "401879197",
@@ -87,8 +92,13 @@
       "kickoffMs": 1798297200000,
       "time": "12:00",
       "status": "post",
-      "tvgId": "SkySportCalcio.it",
-      "bind": "epg"
+      "maybe": [
+        "SkySportsPremierLeague.uk",
+        "ESPN.cl",
+        "ESPN2.cl",
+        "ESPN.ar"
+      ],
+      "bind": "guess"
     },
     {
       "id": "401878733",
@@ -112,7 +122,7 @@
       "kickoff": "2026-12-26T17:00:00-03:00",
       "kickoffMs": 1798315200000,
       "time": "17:00",
-      "status": "in",
+      "status": "post",
       "tvgId": "SkySportCalcio.it",
       "bind": "epg"
     },
