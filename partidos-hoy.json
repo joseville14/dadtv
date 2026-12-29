@@ -1,7 +1,7 @@
 {
   "date": "2026-12-28",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-28T20:06:40-03:00",
+  "builtAt": "2026-12-28T22:07:19-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
@@ -48,7 +48,7 @@
       "kickoff": "2026-12-28T21:00:00-03:00",
       "kickoffMs": 1798502400000,
       "time": "21:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -67,7 +67,7 @@
       "kickoff": "2026-12-28T21:00:00-03:00",
       "kickoffMs": 1798502400000,
       "time": "21:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -86,7 +86,7 @@
       "kickoff": "2026-12-28T21:00:00-03:00",
       "kickoffMs": 1798502400000,
       "time": "21:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -105,7 +105,7 @@
       "kickoff": "2026-12-28T21:00:00-03:00",
       "kickoffMs": 1798502400000,
       "time": "21:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
@@ -124,7 +124,7 @@
       "kickoff": "2026-12-28T22:00:00-03:00",
       "kickoffMs": 1798506000000,
       "time": "22:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SportsnetWest.ca",
         "Sportsnet.ca",
