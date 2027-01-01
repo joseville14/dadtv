@@ -1,7 +1,7 @@
 {
   "date": "2026-12-31",
   "tz": "America/Santiago",
-  "builtAt": "2026-12-31T20:07:21-03:00",
+  "builtAt": "2026-12-31T22:06:18-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
@@ -124,7 +124,7 @@
       "kickoff": "2026-12-31T20:00:00-03:00",
       "kickoffMs": 1798758000000,
       "time": "20:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "ESPN2.br",
       "bind": "epg"
     },
