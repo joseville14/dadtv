@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
   "tz": "America/Santiago",
-  "builtAt": "2027-01-02T08:06:17-03:00",
+  "builtAt": "2027-01-02T10:06:18-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
@@ -29,7 +29,7 @@
       "kickoff": "2027-01-02T08:30:00-03:00",
       "kickoffMs": 1798889400000,
       "time": "08:30",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SkySportCalcio.it",
         "DAZN1.it"
@@ -45,7 +45,7 @@
       "kickoff": "2027-01-02T09:30:00-03:00",
       "kickoffMs": 1798893000000,
       "time": "09:30",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SkySportsPremierLeague.uk",
         "ESPN.cl",
@@ -63,7 +63,7 @@
       "kickoff": "2027-01-02T10:00:00-03:00",
       "kickoffMs": 1798894800000,
       "time": "10:00",
-      "status": "pre",
+      "status": "in",
       "tvgId": "DSports.us",
       "bind": "epg"
     },
