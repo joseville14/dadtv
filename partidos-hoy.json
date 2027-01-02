@@ -1,7 +1,7 @@
 {
   "date": "2027-01-02",
   "tz": "America/Santiago",
-  "builtAt": "2027-01-02T12:06:20-03:00",
+  "builtAt": "2027-01-02T14:07:15-03:00",
   "leagues": {
     "chi.1": "ok 0",
     "arg.1": "ok 0",
@@ -76,7 +76,7 @@
       "kickoff": "2027-01-02T11:00:00-03:00",
       "kickoffMs": 1798898400000,
       "time": "11:00",
-      "status": "in",
+      "status": "post",
       "maybe": [
         "SkySportCalcio.it",
         "DAZN1.it"
@@ -92,7 +92,7 @@
       "kickoff": "2027-01-02T11:00:00-03:00",
       "kickoffMs": 1798898400000,
       "time": "11:00",
-      "status": "in",
+      "status": "post",
       "tvgId": "SkySportCalcio.it",
       "bind": "epg"
     },
@@ -105,7 +105,7 @@
       "kickoff": "2027-01-02T12:00:00-03:00",
       "kickoffMs": 1798902000000,
       "time": "12:00",
-      "status": "in",
+      "status": "post",
       "tvgId": "SkySportsPremierLeague.uk",
       "bind": "epg"
     },
@@ -118,7 +118,7 @@
       "kickoff": "2027-01-02T12:00:00-03:00",
       "kickoffMs": 1798902000000,
       "time": "12:00",
-      "status": "in",
+      "status": "post",
       "tvgId": "SkySportsPremierLeague.uk",
       "bind": "epg"
     },
@@ -131,7 +131,7 @@
       "kickoff": "2027-01-02T12:00:00-03:00",
       "kickoffMs": 1798902000000,
       "time": "12:00",
-      "status": "in",
+      "status": "post",
       "maybe": [
         "SkySportsPremierLeague.uk",
         "ESPN.cl",
@@ -149,7 +149,7 @@
       "kickoff": "2027-01-02T12:00:00-03:00",
       "kickoffMs": 1798902000000,
       "time": "12:00",
-      "status": "in",
+      "status": "post",
       "maybe": [
         "SkySportsPremierLeague.uk",
         "ESPN.cl",
@@ -167,7 +167,7 @@
       "kickoff": "2027-01-02T12:00:00-03:00",
       "kickoffMs": 1798902000000,
       "time": "12:00",
-      "status": "in",
+      "status": "post",
       "tvgId": "SkySportsPremierLeague.uk",
       "bind": "epg"
     },
@@ -180,7 +180,7 @@
       "kickoff": "2027-01-02T12:15:00-03:00",
       "kickoffMs": 1798902900000,
       "time": "12:15",
-      "status": "pre",
+      "status": "in",
       "tvgId": "DSports.us",
       "bind": "epg"
     },
@@ -193,7 +193,7 @@
       "kickoff": "2027-01-02T14:00:00-03:00",
       "kickoffMs": 1798909200000,
       "time": "14:00",
-      "status": "pre",
+      "status": "in",
       "maybe": [
         "SkySportCalcio.it",
         "DAZN1.it"
